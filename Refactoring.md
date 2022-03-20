@@ -4,7 +4,7 @@ A refatoração é o processo de melhorar o software de modo que não altere o c
 **Para ir além**
 * Livro: Refactoring do Martin Fowler é a maior referência sobre o assunto refatoração de código.
 <BR>
-![image](https://user-images.githubusercontent.com/386565/159147430-069e5fd8-529c-4b68-97f3-155b5fef3d3a.png)
+![](http://www.etecnologia.com.br/pbpengsw/refatora%C3%A7%C3%A3o_livro.png)
 <BR>
 Por mais de vinte anos, desenvolvedores experientes contaram com o livro Refatoração de Martin Fowler para aperfeiçoar o design de códigos existentes e melhorar a manutenibilidade do software, assim como para deixar o código existente mais fácil de entender.
 Essa nova edição ansiosamente esperada foi atualizada por completo para refletir mudanças vitais no domínio da programação. Refatoração 2ª edição contém um catálogo atualizado das refatorações e inclui exemplos de código JavaScript bem como novos exemplos funcionais que demonstram a refatoração sem classes.
@@ -16,12 +16,11 @@ Assim como na edição original, este livro explica o que é refatoração, por 
 • Escreva testes robustos para suas refatorações.
 • Reconheça as contrapartidas e os obstáculos para a refatoração.
 
-
 <BR><BR>
-Outra referência é site:<BR> 
-* <a href="https://refactoring.guru/"><D>Refactoring and Design Patterns</D></a>
+Outras referências:<BR> 
+• <a href="https://refactoring.guru/"><D>Refactoring and Design Patterns</D></a>
 <BR><BR>
-* <a href="https://engsoftmoderna.info/cap9.html"><D>Exemplos de Refatoração: Engenharia de Software Moderna - Marco Tulio ValenteCapítulo: 9 Refactoring</D></a>
+• <a href="https://engsoftmoderna.info/cap9.html"><D>Exemplos de Refatoração: Engenharia de Software Moderna - Marco Tulio ValenteCapítulo: 9 Refactoring</D></a>
 
 
 
