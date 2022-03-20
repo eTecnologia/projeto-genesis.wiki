@@ -11,7 +11,7 @@ BDD, DDD, IC (Integração Contínua) , CD (Entrega Contínua) e DevOps
 <H2>Lista de Boas Práticas de Engenharia de Software</H2>
 <a href="https://github.com/eTecnologia/devboaspraticas/wiki/Code-Review-(Revis%C3%A3o-de-C%C3%B3digo)"> <D>Code Review</D> </a> 
 <BR>
-<a href="refactoring.html"> <D>Refactoring</D> </a> 
+<a href="https://github.com/eTecnologia/devboaspraticas/wiki/Refactoring"> <D>Refactoring</D> </a> 
 <BR>
 <a href="tdd.html"> <D>TDD</D> </a>
 <BR>
