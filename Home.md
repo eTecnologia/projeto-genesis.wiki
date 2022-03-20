@@ -1,9 +1,8 @@
 ![](http://www.etecnologia.com.br/logos/logo-best%20practice-eng-sw.png)
 <BR>
-Welcome to the devboaspraticas wiki!
-Boas Práticas de Desenvolvimento de Software
+Boas Práticas de Engenharia de Software
 
-Objetivo: Adotar Boas Práticas de Engenharia de Software para melhorar desenvolvimento de produto de software.
+Objetivo: Apresentaar Boas Práticas de Engenharia de Software para melhorar desenvolvimento de produto de software.
 
 Tags: Code Review, Refactoring, TDD, cógido Limpo, Design Patterns, Guia de Estilo, SOLID, Padrão de Teste de Software,
 BDD, DDD, IC (Integração Contínua) , CD (Entrega Contínua) e DevOps   
