@@ -3,7 +3,6 @@ A refatoração é o processo de melhorar o software de modo que não altere o c
 
 **Para ir além**
 * Livro: Refactoring do Martin Fowler é a maior referência sobre o assunto refatoração de código.
-<BR>
 ![](http://www.etecnologia.com.br/pbpengsw/refatora%C3%A7%C3%A3o_livro.png)
 <BR>
 Por mais de vinte anos, desenvolvedores experientes contaram com o livro Refatoração de Martin Fowler para aperfeiçoar o design de códigos existentes e melhorar a manutenibilidade do software, assim como para deixar o código existente mais fácil de entender.
