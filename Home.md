@@ -1,3 +1,5 @@
+![](http://www.etecnologia.com.br/logos/logo-best%20practice-eng-sw.png)
+<BR>
 Welcome to the devboaspraticas wiki!
 Boas Práticas de Desenvolvimento de Software
 
