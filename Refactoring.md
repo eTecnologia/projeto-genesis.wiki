@@ -1,11 +1,10 @@
-Refactoring Refatoração é melhorar o design de código que já escrito.
-A refatoração é o processo de melhorar o software de modo que não altere o comportamento externo do código, embora melhore a sua estrutura interna. É uma maneira disciplinada de reorganizar o código, melhorando a escrita do código e minimizando os defeitos (bugs). 
+A Refatoração (Refactoring) é melhorar o design de código que já escrito. A refatoração é o processo de melhorar o software de modo que não altere o comportamento externo do código, embora melhore a sua estrutura interna. É uma maneira disciplinada de reorganizar o código, melhorando a escrita do código e minimizando os defeitos (bugs). 
 
 **Para ir além**
-* Livro: Refactoring do Martin Fowler é a maior referência sobre o assunto refatoração de código.
+* Livro: Refatoração (Refactoring), 2a. edição, do Martin Fowler é a maior referência sobre o assunto refatoração de código.
 ![](http://www.etecnologia.com.br/pbpengsw/refatora%C3%A7%C3%A3o_livro.png)
 <BR>
-Por mais de vinte anos, desenvolvedores experientes contaram com o livro Refatoração de Martin Fowler para aperfeiçoar o design de códigos existentes e melhorar a manutenibilidade do software, assim como para deixar o código existente mais fácil de entender.
+Por mais de vinte anos, desenvolvedores contaram com o livro Refatoração de Martin Fowler para aperfeiçoar o design de códigos existentes e melhorar a manutenibilidade do software, assim como para deixar o código existente mais simples e fácil de entender.
 Essa nova edição ansiosamente esperada foi atualizada por completo para refletir mudanças vitais no domínio da programação. Refatoração 2ª edição contém um catálogo atualizado das refatorações e inclui exemplos de código JavaScript bem como novos exemplos funcionais que demonstram a refatoração sem classes.
 Assim como na edição original, este livro explica o que é refatoração, por que você deve refatorar, como reorganizar um código que precise de refatoração e como fazer isso de forma bem-sucedida, independentemente da linguagem usada.
 • Entenda o processo e os princípios básicos da refatoração.
