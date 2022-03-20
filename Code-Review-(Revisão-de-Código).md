@@ -8,6 +8,6 @@ Consideramos Code Review como uma prática de inspeção contínua que ajuda a g
 <BR><BR>
 <a href="https://www.rildosan.com/2022/03/guia-para-dar-e-receber-um-bom-code.html"><D>Guia para dar e receber um bom code review</D></a>
 <BR><BR>
-Google: <a href="https://google.github.io/eng-practices/review/reviewer/standard.html"><D>The Standard of Code Review</D></a>
+<a href="https://google.github.io/eng-practices/review/reviewer/standard.html"><D>Google: The Standard of Code Review</D></a>
 <BR><BR>
 <a href="https://www.rildosan.com/2022/03/lista-de-ferramentas-para-automacao-do.html"><D>Ferramentas para automação de Code Review (leitura recomenda)</D></a> 
