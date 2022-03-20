@@ -3,7 +3,7 @@ A revisão geralmente é feita por pares de forma manual e/ou automatizada atrav
 Consideramos Code Review como uma prática de inspeção contínua que ajuda a garantir a qualidade do software.
 
 **Para ir além:**
-Relatório Estado da Revisão do Código de 2020
+<a href="https://drive.google.com/file/d/1BWD2lmybplSFSBTxEF5i2i7Tt0tHyoiy/view"><D>Relatório Estado do Code Review 2021</D></a> 
 
 Post: Guia para dar e receber um bom code review
 
