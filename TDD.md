@@ -3,7 +3,7 @@ O TDD é uma técnica de desenvolvimento de software que se relaciona com o conc
 <img src = "http://www.etecnologia.com.br/pbpengsw/ciclo-tdd-s60.png" title="Ciclo TDD" alt = "Ciclo TDD">
 
 Existem bons livros de refência:
-O livo de refência: TDD Desenvolvimento Guiado por Testes do Kent Beck (Criador do XP - Extreme Programming)
+O livo de refência: TDD Desenvolvimento Guiado por Testes do Kent Beck (Criador do XP - Extreme Programming)<BR>
 <img src = "http://www.etecnologia.com.br/pbpengsw/tdd-livro-s60.png" title="Livro sobre TDD" alt = "Livro sobre TDD">
 
 Mas, o livro recomendamos é <D>Test Development Driven by Example</D> do Kent Beck
