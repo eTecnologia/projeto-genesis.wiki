@@ -7,4 +7,6 @@
 <BR>
 <a href="tdd.html"> <D>TDD - Desenvolvimento Guiado por Testes</D> </a>
 <BR>
-<a href="https://github.com/eTecnologia/projeto-genesis/wiki/C%C3%B3digo-Limpo-(Clean-Code)"> <D>Código Limpo(Clean Code)</D> </a>
+<a href="https://github.com/eTecnologia/projeto-genesis/wiki/C%C3%B3digo-Limpo-(Clean-Code)"> <D>Código Limpo (Clean Code)</D> </a>
+<BR>
+<a href="https://github.com/eTecnologia/projeto-genesis/wiki/C%C3%B3digo-Limpo-(Clean-Code)"> <D>Arquitetura Limpa (Clean Architecture)</D> </a>
