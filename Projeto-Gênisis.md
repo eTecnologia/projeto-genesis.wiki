@@ -1,8 +1,7 @@
-![](http://www.etecnologia.com.br/logos/logo-best%20practice-eng-sw.png)
-<img src="https://www.dropbox.com/home/Projeto/Projeto%20G%C3%AAnesis?preview=logo_projeto_genesis.png">
+<img src="http://www.etecnologia.com.br/pbpengsw/logo_projeto_genesis_eweb.png">
 
 <BR>
-<H1>Projeto Gênisis</H1>
+<H1>Projeto Gênesis</H1>
 Gênesis é um projeto aberto (open source) para disseminar as boas práticas de engenharia de software. 
 As práticas quando aplicadas melhoram a qualidade de código, reduzem defeitos (bugs), facilitam  o 
 entendimento do código, simplifica a manutebilidade e elevam a confiabilidade do produto de software.
