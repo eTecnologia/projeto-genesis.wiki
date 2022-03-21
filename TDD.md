@@ -1,14 +1,15 @@
 TDD - Desevolvimento Guiado por Testes tem como premissa que o código deve ser continuamente testado e refatorado com objetivo de melhorar qualidade do código, reduzir defeitos (bugs) e aprimorar a escrito do código. TDD é é aplicação do conceito: "test-first".
-O TDD é uma técnica de desenvolvimento de software que se relaciona com o conceito de verificação e validação e se baseia em um ciclo curto de repetições: 
+O TDD é uma técnica de desenvolvimento de software que se relaciona com o conceito de verificação e validação e se baseia em um ciclo curto de repetições:<BR> 
 <img src = "http://www.etecnologia.com.br/pbpengsw/ciclo-tdd-s60.png" title="Ciclo TDD" alt = "Ciclo TDD">
 
 Existem bons livros de refência:
-* O livo de refência: TDD Desenvolvimento Guiado por Testes do Kent Beck (Criador do XP - Extreme Programming)
+O livo de refência: TDD Desenvolvimento Guiado por Testes do Kent Beck (Criador do XP - Extreme Programming)
 <img src = "http://www.etecnologia.com.br/pbpengsw/tdd-livro-s60.png" title="Livro sobre TDD" alt = "Livro sobre TDD">
 
 Mas, o livro recomendamos é <D>Test Development Driven by Example</D> do Kent Beck
 <imagem do livro>
 <img src="http://www.etecnologia.com.br/pbpengsw/tdd-by-example-livro.png">
+<BR>
 <D>Resenha do Livro:</D>
 Desenvolvimento Orientado a Testes por Exemplo é dividido em 3 partes. O livro inicia com uma rápida introdução ao processo TDD (vermelho, verde, refatoração). Para quem não conhece o TDD, a ideia é sempre escrevermos os testes primeiro (test-first). Então, a primeira coisa que fazemos é escrever um teste com falha (vermelho). Em seguida, escrevemos código suficiente para que o teste passe (verde). Por fim, eliminamos a duplicação e/ou retrabalhamos o design, refatoramos, para tornar o código que era "apenas o suficiente para passar" em código de qualidade.
 
@@ -21,7 +22,7 @@ Na segunda parte o autor constrói uma estrutura de teste de unidade com Python.
 
 <D>Terceira Parte: Padrões para Desenvolvimento Orientado a Testes</D>
 A terceira parte apresenta um catálogo de diferentes padrões que podem ser usados para ajudar no TDD. Isso inclui os padrões usados para os próprios testes, bem como os padrões usados no código testado.
-<BR>
+<BR><BR>
 <D>Para ir além</D>
 
 
