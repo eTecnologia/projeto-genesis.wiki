@@ -6,11 +6,11 @@ Existem bons livros de refência:
 O livo de refência: TDD Desenvolvimento Guiado por Testes do Kent Beck (Criador do XP - Extreme Programming)<BR>
 <img src = "http://www.etecnologia.com.br/pbpengsw/tdd-livro-s60.png" title="Livro sobre TDD" alt = "Livro sobre TDD">
 
-Mas, o livro recomendamos é <D>Test Development Driven by Example</D> do Kent Beck
-<imagem do livro>
+Mas, o livro que recomendamos é <D>Test-Driven Development by Example</D> do Kent Beck
+<BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/tdd-by-example-livro.png">
 <BR>
-<D>Resenha do Livro:</D>
+<D>Resenha do Livro:</D><BR>
 Desenvolvimento Orientado a Testes por Exemplo é dividido em 3 partes. O livro inicia com uma rápida introdução ao processo TDD (vermelho, verde, refatoração). Para quem não conhece o TDD, a ideia é sempre escrevermos os testes primeiro (test-first). Então, a primeira coisa que fazemos é escrever um teste com falha (vermelho). Em seguida, escrevemos código suficiente para que o teste passe (verde). Por fim, eliminamos a duplicação e/ou retrabalhamos o design, refatoramos, para tornar o código que era "apenas o suficiente para passar" em código de qualidade.
 
 <D>Primeira Parte: O Exemplo de Dinheiro</D>
