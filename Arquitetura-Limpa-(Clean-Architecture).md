@@ -3,7 +3,7 @@ A Arquitetura Limpa (Clean Architecture) é um modelo de arquitetura que ajuda a
 
 Livro Recomendado: Arquitetura Limpa do Robert C. Martin (Uncle Bob)
 <BR>
-<img src="http://www.etecnologia.com.br/pbpengsw/clean-architecture-s80-livro.png">
+<img src="http://www.etecnologia.com.br/pbpengsw/clean-architecture-s60-livro.png">
 <BR>
 <strong>Resenha:</strong>
 <BR>
