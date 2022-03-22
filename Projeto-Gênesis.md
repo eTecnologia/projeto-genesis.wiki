@@ -10,6 +10,8 @@
 <a href="https://github.com/eTecnologia/projeto-genesis/wiki/C%C3%B3digo-Limpo-(Clean-Code)"> <D>Código Limpo (Clean Code)</D> </a>
 <BR>
 <a href="https://github.com/eTecnologia/projeto-genesis/wiki/Arquitetura-Limpa-(Clean-Architecture)"> <D>Arquitetura Limpa (Clean Architecture)</D> </a>
-
-Contéudo:
+<BR>
+<BR>
+[](comentários)
+Contéudo:<BR>
 Revisão de Código (Code Review), Rafatoração (Refactoring), TDD, cógido Limpo (Clean Code), Arquitetura Limpa (Clean Architecture), Design Patterns, Guia de Estilo (Style Guide), Design System, SOLID, Padrão de Teste de Software, BDD, DDD, IC (Integração Contínua) , CD (Entrega Contínua), Orientação a Objetos e DevOps
