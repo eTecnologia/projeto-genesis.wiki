@@ -1,5 +1,6 @@
-A Arquitetura Limpa (Clean Architecture) é um modelo de arquitetura que ajuda a organizar a estrutura do software em camadas 
-(Regra de Negócio, Interface de Usuários e Dados)
+Uma boa arquitetura de software por princípio cria uma separação em camadas, camadas de interface do usuário, de regras de negócio e de dados.
+O design da arquitetura ainda tem como objetivo reduzir o acoplamento de seus componentes, deixando-a independente de tecnologia, frameworks e/ou bibliotecas.
+A arquitetura limpa ainda melhora testabilidade e legibilidade a estrutura do software e principalmente tornando o software mais fácil para manter e evoluir.
 
 Livro Recomendado: Arquitetura Limpa do Robert C. Martin (Uncle Bob)
 <BR>
@@ -19,3 +20,23 @@ As regras universais de arquitetura de software aumentam dramaticamente a produt
 Arquitetura Limpa é uma leitura essencial para profissionais que já atuam ou querem ingressar no mercado, como arquitetos de software, analistas de sistemas, designers de sistemas, gerentes de software e programadores que precisam executar designs de outras pessoas.
 
 <strong>Para ir além</strong>
+
+Vídeos no Youtube sobre Arquitetura Limpa (Clean Architecture)
+
+<a href="https://www.youtube.com/watch?v=Nsjsiz2A9mg"><strong>Clean Architecture and Design (Robert C. Martin)</strong></a>
+Clean Architecture and Design (Robert C. Martin)
+https://www.youtube.com/watch?v=Nsjsiz2A9mg
+
+<a href="https://www.youtube.com/watch?v=SxJPQ5qXisw"><strong>The Clean Architecture (Ian Cooper)</strong></a>
+
+<a href="https://www.youtube.com/watch?v=BuSf7VsH064"><strong>Clean Architecture (Wesley Willians e Rodrigo Branas)</strong></a>
+
+<a href="https://www.youtube.com/watch?v=ONj4zvLtmpA"><strong>Intodução ao Clean Architecture (Otavio Lemos)</strong></a>
+<<a href="https://www.youtube.com/results?search_query=Clean+Architecture+Otavio+Lemos"><strong>Exitem diversos vídeos do Otavio Lemos sobre Arquitetura Limpa</strong></a>
+
+<a href="https://www.youtube.com/watch?v=UlrMt9lvObI"><strong>Case: Construindo aplicações escaláveis no Mercado Livre</strong></a>
+
+<a href="https://www.youtube.com/watch?v=HynTfTli4mw"><strong>Entenda CLEAN ARCHITECTURE de uma vez por todas! Canal: Como DEV ser!</strong></a>
+
+<a href="https://www.youtube.com/watch?v=DaRpFF-di4w"><strong>Clean Code with Robert C. Martin (Rodrigo Branas e Robert C. Martin)</strong></a>
+
