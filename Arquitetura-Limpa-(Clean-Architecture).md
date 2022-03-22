@@ -14,7 +14,8 @@ As regras universais de arquitetura de software aumentam dramaticamente a produt
 - Saiba identificar o que é crucialmente importante e o que é apenas um "detalhe"; 
 - Implemente estruturas ótimas e de alto nível para web, banco de dados, thick-client, console e aplicativos incorporados; 
 - Defina limites e camadas adequadas e organize os componentes e serviços; 
-- Saiba por que designs e arquiteturas dão errado e como prevenir (ou corrigir) essas falhas; 
+- Saiba por que designs e arquiteturas dão errado e como prevenir (ou corrigir) essas falhas;<BR>
+ 
 Arquitetura Limpa é uma leitura essencial para profissionais que já atuam ou querem ingressar no mercado, como arquitetos de software, analistas de sistemas, designers de sistemas, gerentes de software e programadores que precisam executar designs de outras pessoas.
 
 <strong>Para ir além</strong>
