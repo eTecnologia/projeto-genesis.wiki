@@ -24,15 +24,13 @@ Arquitetura Limpa é uma leitura essencial para profissionais que já atuam ou q
 Vídeos no Youtube sobre Arquitetura Limpa (Clean Architecture)
 
 <a href="https://www.youtube.com/watch?v=Nsjsiz2A9mg"><strong>Clean Architecture and Design (Robert C. Martin)</strong></a>
-Clean Architecture and Design (Robert C. Martin)
-https://www.youtube.com/watch?v=Nsjsiz2A9mg
 
 <a href="https://www.youtube.com/watch?v=SxJPQ5qXisw"><strong>The Clean Architecture (Ian Cooper)</strong></a>
 
 <a href="https://www.youtube.com/watch?v=BuSf7VsH064"><strong>Clean Architecture (Wesley Willians e Rodrigo Branas)</strong></a>
 
 <a href="https://www.youtube.com/watch?v=ONj4zvLtmpA"><strong>Intodução ao Clean Architecture (Otavio Lemos)</strong></a>
-<<a href="https://www.youtube.com/results?search_query=Clean+Architecture+Otavio+Lemos"><strong>Exitem diversos vídeos do Otavio Lemos sobre Arquitetura Limpa</strong></a>
+<a href="https://www.youtube.com/results?search_query=Clean+Architecture+Otavio+Lemos"><strong>Exitem diversos vídeos do Otavio Lemos sobre Arquitetura Limpa</strong></a>
 
 <a href="https://www.youtube.com/watch?v=UlrMt9lvObI"><strong>Case: Construindo aplicações escaláveis no Mercado Livre</strong></a>
 
