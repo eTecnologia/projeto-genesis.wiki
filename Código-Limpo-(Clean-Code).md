@@ -22,7 +22,6 @@ Após ler este livro os leitores saberão:
 - Como aplicar testes de unidade e praticar o desenvolvimento guiado por testes 
 Este livro é essencial para qualquer desenvolvedor, engenheiro de software, gerente de projeto, líder de equipes ou analistas de sistemas com interesse em construir códigos melhores.
 
-
 <strong>Para ir além:</strong><BR>
 Vídeos:<BR>
 <a href="https://www.youtube.com/watch?v=DaRpFF-di4w"><strong>Clean Code with Robert C. Marti</strong></a>
@@ -30,7 +29,6 @@ Vídeos:<BR>
 <a href="https://www.youtube.com/watch?v=rkzviFgf6P"><strong>Aula #1 Clean Code na prática (Luiz)</strong></a><BR>
 <a href="https://www.youtube.com/watch?v=GDrHNqDLcXg"><strong>Aula #2 Clean Code na prática (Luiz)</strong></a><BR>
 <a href="https://www.youtube.com/watch?v=7eRPoNZjFnM"><strong>Aula #3 Clean Code na prática (Luiz)</strong></a><BR>
-<BR>
 <a href="https://www.youtube.com/watch?v=9w3o9NHXqu0&list=PLMdYygf53DP5Sc6yFYs6ZmjsuuA2fu0TK">
 <strong>Coletânia do Filipe Deschamps sobre Clean Code</strong></a><BR>
 Posts:<BR>
