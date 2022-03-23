@@ -25,8 +25,7 @@ Este livro é essencial para qualquer desenvolvedor, engenheiro de software, ger
 
 <strong>Para ir além:</strong>
 Vídeos:<BR>
-<a href=" "><strong>  </strong></a>
-https://www.youtube.com/watch?v=DaRpFF-di4w
+<a href="https://www.youtube.com/watch?v=DaRpFF-di4w"><strong>Clean Code with Robert C. Marti</strong></a>
 <BR>
 <a href="https://www.youtube.com/watch?v=rkzviFgf6P"><strong>Aula #1 Clean Code na prática (Luiz)</strong></a><BR>
 <a href="https://www.youtube.com/watch?v=GDrHNqDLcXg"><strong>Aula #2 Clean Code na prática (Luiz)</strong></a><BR>
