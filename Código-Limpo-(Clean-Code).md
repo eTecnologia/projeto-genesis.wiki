@@ -33,7 +33,7 @@ Vídeos:<BR>
 <BR>
 <a href="https://www.youtube.com/watch?v=9w3o9NHXqu0&list=PLMdYygf53DP5Sc6yFYs6ZmjsuuA2fu0TK">
 <strong>Coletânia do Filipe Deschamps sobre Clean Code</strong></a><BR>
-<BR><BR>
+<BR>
 Posts:<BR>
 <a href="https://balta.io/blog/clean-code"><strong>Clean Code - Guia e Exemplos em C# (André Baltieri)</strong></a>
 <BR>
