@@ -24,9 +24,22 @@ Este livro é essencial para qualquer desenvolvedor, engenheiro de software, ger
 
 
 <strong>Para ir além:</strong>
-
+Vídeos:<BR>
 <a href=" "><strong>  </strong></a>
 https://www.youtube.com/watch?v=DaRpFF-di4w
-
-
-
+<BR>
+<a href="https://www.youtube.com/watch?v=rkzviFgf6P"><strong>Aula #1 Clean Code na prática (Luiz)</strong></a>
+<a href="https://www.youtube.com/watch?v=GDrHNqDLcXg"><strong>Aula #2 Clean Code na prática (Luiz)</strong></a>
+<a href="https://www.youtube.com/watch?v=7eRPoNZjFnM"><strong>Aula #3 Clean Code na prática (Luiz)</strong></a>
+<BR>
+<a href="https://www.youtube.com/watch?v=9w3o9NHXqu0&list=PLMdYygf53DP5Sc6yFYs6ZmjsuuA2fu0TK">
+<strong>Coletânia do Filipe Deschamps sobre Clean Code</strong></a>
+<BR><BR>
+Posts:
+<a href="https://balta.io/blog/clean-code"><strong>Clean Code - Guia e Exemplos em C# (André Baltieri)</strong></a>
+<BR>
+<a href="http://www.fabriciorissetto.com/blog/clean-code/"><strong>Clean Code - Dicas</strong></a>
+<BR>
+<a href="https://php.com.br/42?codigo-limpo-em-php"><strong>Código limpo com PHP</strong></a>
+<BR>
+<a href="https://github.com/felipe-augusto/clean-code-javascript"><strong>Clean Code com Javascript (github - Felipe Augusto)</strong></a>
