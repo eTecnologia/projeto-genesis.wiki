@@ -23,7 +23,7 @@ Após ler este livro os leitores saberão:
 Este livro é essencial para qualquer desenvolvedor, engenheiro de software, gerente de projeto, líder de equipes ou analistas de sistemas com interesse em construir códigos melhores.
 
 
-<strong>Para ir além:</strong>
+<strong>Para ir além:</strong><BR>
 Vídeos:<BR>
 <a href="https://www.youtube.com/watch?v=DaRpFF-di4w"><strong>Clean Code with Robert C. Marti</strong></a>
 <BR>
@@ -33,7 +33,6 @@ Vídeos:<BR>
 <BR>
 <a href="https://www.youtube.com/watch?v=9w3o9NHXqu0&list=PLMdYygf53DP5Sc6yFYs6ZmjsuuA2fu0TK">
 <strong>Coletânia do Filipe Deschamps sobre Clean Code</strong></a><BR>
-<BR>
 Posts:<BR>
 <a href="https://balta.io/blog/clean-code"><strong>Clean Code - Guia e Exemplos em C# (André Baltieri)</strong></a>
 <BR>
