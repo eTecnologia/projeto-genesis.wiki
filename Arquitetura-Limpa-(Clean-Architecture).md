@@ -1,6 +1,6 @@
 Uma boa arquitetura de software por princípio cria uma separação em camadas, camadas de interface do usuário, de regras de negócio e de dados.
 O design da arquitetura ainda tem como objetivo reduzir o acoplamento de seus componentes, deixando-a independente de tecnologia, frameworks e/ou bibliotecas.
-A arquitetura limpa ainda melhora testabilidade e legibilidade a estrutura do software e principalmente tornando o software mais fácil para manter e evoluir.
+A arquitetura limpa ainda melhora organização, testabilidade, legibilidade da estrutura do software e principalmente tornando o software mais fácil para manter e evoluir.
 
 Livro Recomendado: Arquitetura Limpa do Robert C. Martin (Uncle Bob)
 <BR>
