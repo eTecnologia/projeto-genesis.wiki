@@ -21,5 +21,8 @@ Este livro é essencial para qualquer desenvolvedor, engenheiro de software, ger
 
 <strong>Para ir além:</strong>
 
+<a href=" "><strong>  </strong></a>
+https://www.youtube.com/watch?v=DaRpFF-di4w
+
 
 
