@@ -50,9 +50,9 @@ Design Patterns pode aplicado a diversas linguagens de programação como PHP, J
 
 
 
-<img src="http://www.etecnologia.com.br/pbpengsw/PHP-8-Objects-Patterns-and-Practice.jpg" style="width:100px;height:200px;">
-<img src="http://www.etecnologia.com.br/pbpengsw/first-head-design-patterns.png" style="width:100px;height:200px;">
-<img src="http://www.etecnologia.com.br/pbpengsw/design-patterns-in-c-sharp.jpg" style="width:100px;height:200px;">
+<img src="http://www.etecnologia.com.br/pbpengsw/PHP-8-Objects-Patterns-and-Practice.jpg" width="128" height="128">
+<img src="http://www.etecnologia.com.br/pbpengsw/first-head-design-patterns.png" width="128" height="128">
+<img src="http://www.etecnologia.com.br/pbpengsw/design-patterns-in-c-sharp.jpg" width="128" height="128">
 
 <table>
   <tr>
