@@ -39,15 +39,15 @@ Design Patterns pode aplicado a diversas linguagens de programação como PHP, J
   <tr>
     <td><img src="http://www.etecnologia.com.br/pbpengsw/PHP-8-Objects-Patterns-and-Practice.jpg" style="width:100px;height:200px;"></td>
 
-    <td><img src="http://www.etecnologia.com.br/pbpengsw/first-head-design-patterns.png"></td>
+    <td><img src="http://www.etecnologia.com.br/pbpengsw/first-head-design-patterns.png" style="width:100px;height:200px;"></td>
 
-    <td><img src="http://www.etecnologia.com.br/pbpengsw/mastering-python-design-patterns.jpg"></td>
+    <td><img src="http://www.etecnologia.com.br/pbpengsw/mastering-python-design-patterns.jpg" style="width:100px;height:200px;"></td>
 
-    <td><img src="http://www.etecnologia.com.br/pbpengsw/design-patterns-in-c-sharp.jpg"></td>
+    <td><img src="http://www.etecnologia.com.br/pbpengsw/design-patterns-in-c-sharp.jpg" style="width:100px;height:200px;"></td>
 
-    <td><img src="http://www.etecnologia.com.br/pbpengsw/hands-on-design-patterns-with-delphi.jpg"></td>
+    <td><img src="http://www.etecnologia.com.br/pbpengsw/hands-on-design-patterns-with-delphi.jpg" style="width:100px;height:200px;"></td>
 
-    <td><img src="http://www.etecnologia.com.br/pbpengsw/hands-on-design-pattrns-with-cplus-plus.jpg"></td>
+    <td><img src="http://www.etecnologia.com.br/pbpengsw/hands-on-design-pattrns-with-cplus-plus.jpg" style="width:100px;height:200px;"></td>
 
   </tr>
 </table>
