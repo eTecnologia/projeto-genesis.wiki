@@ -5,11 +5,23 @@ de software.
 <strong>Por que usar padrões de projeto?</strong>
 <BR>
 - Primeiro para não perder tempo reinventando a roda, muitas vezes, temos problemas
-no desenvolvimento de software e podemos aplicar padrões para resolve-los.
+no desenvolvimento de software e podemos aplicar padrões para resolve-los.<BR>
 - Segundo: Software orientada a objeto deve ser bem-estruturado, ser simples
 e fácil de compreender e possuir qualidade.
 <BR>
 <BR>
+Uma das maneiras de medir a qualidade de um software orientado a objetos é
+avaliar se os desenvolvedores tomaram bastante cuidado com as colaborações comuns
+entre seus objetos. Aplicar padrões de projetos durante o desenvolvimento de um
+software pode levar a uma estrutura enxuta, tornar o código mais simples e muito 
+mais compreensível do que aquelas produzidas quando estes padrões são ignorados.
+<BR>
+<BR>
+Classificaçao de Padrões de Projeto<BR> 
+Padrões de projeto diferem por sua complexidade, nível de detalhe e grau de aplicabilidade. Além disso, eles podem ser categorizados por seu
+propósito e divididos em três grupos
+<BR>
+Tabela Resumo de Padrões de Projetos:
 <table>
   <tr>
     <th>Padrões Criacionais</th>
@@ -30,28 +42,28 @@ e fácil de compreender e possuir qualidade.
         Singleton<BR>
  </td>
     <td>
-        Private class data
-        Adapter
-        Bridge
-        Composite
-        Decorator
-        Façade (ou Facade)
-        Business Delegate
-        Flyweight
-        Proxy
+        Private class data<BR>
+        Adapter<BR>
+        Bridge<BR>
+        Composite<BR>
+        Decorator<BR>
+        Façade (ou Facade)<BR>
+        Business Delegate<BR>
+        Flyweight<BR>
+        Proxy<BR>
   </td>
     <td> 
-    Chain of Responsibility
-    Command
-    Interpreter
-    Iterator
-    Mediator
-    Memento
-    Observer
-    State
-    Strategy
-    Template Method
-    Visitor
+    Chain of Responsibility<BR>
+    Command<BR>
+    Interpreter<BR>
+    Iterator<BR>
+    Mediator<BR>
+    Memento<BR>
+    Observer<BR>
+    State<BR>
+    Strategy<BR>
+    Template Method<BR>
+    Visitor<BR>
 </td>
   </tr>
 
@@ -60,11 +72,6 @@ e fácil de compreender e possuir qualidade.
 
 
 
-Uma das maneiras de medir a qualidade de um software orientado a objetos é
-avaliar se os desenvolvedores tomaram bastante cuidado com as colaborações comuns
-entre seus objetos. Aplicar padrões de projetos durante o desenvolvimento de um
-software pode levar a uma estrutura enxuta, tornar o código mais simples e muito 
-mais compreensível do que aquelas produzidas quando estes padrões são ignorados.
 <BR>
 <BR>
 Existem diversas formas de aprender mais sobre Padrões de Projetos (Design Patterns), mas
