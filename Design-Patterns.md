@@ -11,7 +11,7 @@ de software.
 Uma das maneiras de medir a qualidade de um software orientado a objetos é avaliar se os desenvolvedores tomaram bastante cuidado com as colaborações comuns entre seus objetos. Aplicar padrões de projetos durante o desenvolvimento de um software pode levar a uma estrutura enxuta, tornar o código mais simples e muito mais compreensível do que aquelas produzidas quando estes padrões são ignorados.
 <BR>
 <BR>
-Classificaçao de Padrões de Projeto<BR> 
+<strong>Classificaçao de Padrões de Projeto</strong><BR> 
 Padrões de projeto diferem por sua complexidade, nível de detalhe e grau de aplicabilidade. Além disso, eles podem ser categorizados por seu
 propósito e divididos em três grupos
 <BR>
@@ -66,18 +66,11 @@ propósito e divididos em três grupos
      Visitor<BR>
 </td>
   </tr>
-
-
 </table>
-
-
-
 <BR>
 <BR>
-Existem diversas formas de aprender mais sobre Padrões de Projetos (Design Patterns), mas
-recomendamos começar pelos livros para conhecer e entender como e quando aplicar os padrões.
-Em sofware a teoria e prática tem a mesma importância, logo, não esqueça de praticar
-a implementação dos padrões através de projetos de software.
+Existem diversas formas de aprender mais sobre Padrões de Projetos (Design Patterns), mas recomendamos começar pelos livros para conhecer e entender como e quando aplicar os padrões.
+Em sofware a teoria e prática tem a mesma importância, logo, não esqueça de praticar a implementação dos padrões através de projetos de software.
 <BR>
 <BR>
 <strong>Livros que recomendamos</strong>
