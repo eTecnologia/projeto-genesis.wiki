@@ -23,7 +23,7 @@ a implementação dos padrões através de projetos de software.
 <BR>
 <strong>Livros que recomendamos</strong>
 <BR>
-<img src=" " >
+<img src="http://www.etecnologia.com.br/pbpengsw/Design%20Patterns-livro.png" >
 <BR>
 No livro Padrões de Projetos os autores Erich Gamma, Richard Helm, Ralph Johnson e John Vlissides 
 - conhecidos como Gangue dos Quatros (Gang of Four, ou GoF), introduzem os princípios de padrões 
