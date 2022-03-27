@@ -14,12 +14,15 @@ entre seus objetos. Aplicar padrões de projetos durante o desenvolvimento de um
 software pode levar a uma estrutura enxuta, tornar o código mais simples e muito 
 mais compreensível do que aquelas produzidas quando estes padrões são ignorados.
 <BR>
+<BR>
 Existem diversas formas de aprender mais sobre Padrões de Projetos (Design Patterns), mas
 recomendamos começar pelos livros para conhecer e entender como e quando aplicar os padrões.
 Em sofware a teoria e prática tem a mesma importância, logo, não esqueça de praticar
 a implementação dos padrões através de projetos de software.
 <BR>
-**Livros que recomendamos**
+<BR>
+<strong>Livros que recomendamos</strong>
+<BR>
 <img src=" " >
 <BR>
 No livro Padrões de Projetos autores Erich Gamma, Richard Helm, Ralph Johnson e John Vlissides 
