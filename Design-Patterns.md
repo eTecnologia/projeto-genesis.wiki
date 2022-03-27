@@ -8,6 +8,57 @@ de software.
 no desenvolvimento de software e podemos aplicar padrões para resolve-los.
 - Segundo: Software orientada a objeto deve ser bem-estruturado, ser simples
 e fácil de compreender e possuir qualidade.
+<BR>
+<table>
+  <tr>
+    <th>Padrões Criacionais</th>
+    <th>Padrões Estruturais</th>
+    <th>Padrões Comportamentais</th>
+  </tr>
+  <tr>
+    <td>Estes padrões fornecem vários mecanismos de criação de objetos, que aumentam a flexibilidade e reutilização de código já existente.</td>
+    <td>Estes padrões explicam como montar objetos e classes em estruturas maiores mas ainda mantendo essas estruturas flexíveis e eficientes</td>
+    <td>Estes padrões são voltados aos algoritmos e a designação de responsabilidades entre objetos</td>
+  </tr>
+  <tr>
+    <td>Abstract Factory
+        Object pool
+        Builder
+        Factory Method
+        Prototype
+        Singleton
+ </td>
+    <td>
+        Private class data
+        Adapter
+        Bridge
+        Composite
+        Decorator
+        Façade (ou Facade)
+        Business Delegate
+        Flyweight
+        Proxy
+  </td>
+    <td> 
+    Chain of Responsibility
+    Command
+    Interpreter
+    Iterator
+    Mediator
+    Memento
+    Observer
+    State
+    Strategy
+    Template Method
+    Visitor
+</td>
+  </tr>
+
+
+</table>
+
+
+
 Uma das maneiras de medir a qualidade de um software orientado a objetos é
 avaliar se os desenvolvedores tomaram bastante cuidado com as colaborações comuns
 entre seus objetos. Aplicar padrões de projetos durante o desenvolvimento de um
@@ -37,15 +88,7 @@ Design Patterns pode aplicado a diversas linguagens de programação como PHP, J
 <BR>
 
 <!--
-<table>
-  <tr>
-    <td>Alfreds Futterkiste</td>
-    <td>Maria Anders</td>
-    <td>Germany</td>
-    <td>Maria Anders</td>
-    <td>Germany</td>
-  </tr>
-</table>
+
 -->
 <a href="https://www.amazon.com.br/PHP-Objects-Patterns-Practice-Enhancements-ebook/dp/B091MDYCP8/ref=sr_1_2?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=I469GIOGOOL6&keywords=design+patterns+php&qid=1648411735&sprefix=design+patterns+php%2Caps%2C276&sr=8-2&ufe=app_do%3Aamzn1.fos.4bddec23-2dcf-4403-8597-e1a02442043d">
 <img src="http://www.etecnologia.com.br/pbpengsw/PHP-8-Objects-Patterns-and-Practice.jpg" width="128" height="188"></a>
