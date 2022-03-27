@@ -33,7 +33,7 @@ de projetos e fornecem um catálogo dos mesmos. Assim, este livro traz duas impo
 desenvolvedor atuante pode aplicar na criação de suas próprias aplicações.
 <BR>
 <BR>
-Design Patterns pode aplicado a diversas linguagens de programação como PHP, Java, C#, C++ e Delphi: 
+Design Patterns pode aplicado a diversas linguagens de programação como PHP, Java, C#, Delphi e C++: 
 <BR>
 
 <!--
