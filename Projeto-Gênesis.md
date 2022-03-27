@@ -11,6 +11,7 @@
 <BR>
 <a href="https://github.com/eTecnologia/projeto-genesis/wiki/Arquitetura-Limpa-(Clean-Architecture)"> <D>Arquitetura Limpa (Clean Architecture)</D> </a>
 <BR>
+<a href="https://github.com/eTecnologia/projeto-genesis/wiki/Design-Patterns"><strong>Padrões de Projetos (Design Patterns)</strong></a>
 <BR>
 <!--
 Contéudo:<BR>
