@@ -35,6 +35,21 @@ desenvolvedor atuante pode aplicar na criação de suas próprias aplicações.
 <BR>
 Design Patterns pode aplicado a diversas linguagens de programação como PHP, Java, C#, C++ e Delphi: 
 <BR>
+
+
+
+
+<table>
+  <tr>
+    <td>Alfreds Futterkiste</td>
+    <td>Maria Anders</td>
+    <td>Germany</td>
+    <td>Maria Anders</td>
+    <td>Germany</td>
+  </tr>
+</table>
+
+
 <table>
   <tr>
     <td><img src="http://www.etecnologia.com.br/pbpengsw/PHP-8-Objects-Patterns-and-Practice.jpg" style="width:100px;height:200px;"></td>
