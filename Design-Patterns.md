@@ -68,6 +68,18 @@ propósito e divididos em três grupos
   </tr>
 </table>
 <BR>
+Estrutura:
+A maioria dos padrões são descritos formalmente para que as pessoas possam reproduzi-los em diferentes contextos. 
+- O <strong>Propósito</strong> do padrão descreve brevemente o problema e a solução.
+- A <strong>Motivação</strong> explica a fundo o problema e a solução que o padrão torna possível.
+- As <strong>Estruturas</strong> de classes mostram cada parte do padrão e como se relacionam.
+- <strong>Exemplos</strong> de código em uma das linguagens de programação populares tornam mais fácil compreender a ideia por trás do padrão.
+<BR>
+<BR>
+O Propósito do padrão descreve brevemente o problema e a solução.
+A Motivação explica a fundo o problema e a solução que o padrão torna possível.
+As Estruturas de classes mostram cada parte do padrão e como se relacionam.
+Exemplos de código em uma das linguagens de programação populares tornam mais fácil compreender a ideia por trás do padrão.
 <BR>
 Existem diversas formas de aprender mais sobre Padrões de Projetos (Design Patterns), mas recomendamos começar pelos livros para conhecer e entender como e quando aplicar os padrões.
 Em sofware a teoria e prática tem a mesma importância, logo, não esqueça de praticar a implementação dos padrões através de projetos de software.
