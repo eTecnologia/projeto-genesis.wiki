@@ -1,0 +1,28 @@
+**O que são padrões de projeto (Design Patterns)?**
+- Padrões de projeto são soluções típicas e reusáveis para problemas comuns em desenvolvimento
+de software.
+**Por que usar padrões de projeto?**
+- Primeiro para não perder tempo reinventando a roda, muitas vezes, temos problemas
+no desenvolvimento de software e podemos aplicar padrões para resolve-los.
+- Segundo: Software orientada a objeto deve ser bem-estruturado, ser simples
+e fácil de compreender e possuir qualidade.
+Uma das maneiras de medir a qualidade de um software orientado a objetos é
+avaliar se os desenvolvedores tomaram bastante cuidado com as colaborações comuns
+entre seus objetos. Aplicar padrões de projetos durante o desenvolvimento de um
+software pode levar a uma estrutura enxuta, tornar o código mais simples e muito 
+mais compreensível do que aquelas produzidas quando estes padrões são ignorados.
+
+Existem diversas formas de aprender mais sobre Padrões de Projetos (Design Patterns), mas
+recomendamos começar pelos livros para conhecer e entender como e quando aplicar os padrões.
+Em sofware a teoria e prática tem a mesma importância, logo, não esqueça de praticar
+a implementação dos padrões através de projetos de software.
+
+**Livros que recomendamos**
+<img src=" " >
+
+No livro Padrões de Projetos autores Erich Gamma, Richard Helm, Ralph Johnson e John Vlissides 
+- conhecidos como Gangue dos Quatros (Gang of Four, ou GoF), introduzem os princípios de padrões 
+de projetos e fornecem um catálogo dos mesmos. Assim, este livro traz duas importantes contribuições:
+- Primeiro, mostra o papel que padrões de projetos podem exercer na arquitetura de sistemas complexos. 
+- Segundo, fornece uma referência muito prática para um conjunto de padrões muito bem concebidos que o
+desenvolvedor atuante pode aplicar na criação de suas próprias aplicações.
