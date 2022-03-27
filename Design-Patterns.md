@@ -36,9 +36,7 @@ desenvolvedor atuante pode aplicar na criação de suas próprias aplicações.
 Design Patterns pode aplicado a diversas linguagens de programação como PHP, Java, C#, C++ e Delphi: 
 <BR>
 
-
-
-
+<!--
 <table>
   <tr>
     <td>Alfreds Futterkiste</td>
@@ -48,7 +46,13 @@ Design Patterns pode aplicado a diversas linguagens de programação como PHP, J
     <td>Germany</td>
   </tr>
 </table>
+-->
 
+
+
+<img src="http://www.etecnologia.com.br/pbpengsw/PHP-8-Objects-Patterns-and-Practice.jpg" style="width:100px;height:200px;">
+<img src="http://www.etecnologia.com.br/pbpengsw/first-head-design-patterns.png" style="width:100px;height:200px;">
+<img src="http://www.etecnologia.com.br/pbpengsw/design-patterns-in-c-sharp.jpg" style="width:100px;height:200px;">
 
 <table>
   <tr>
