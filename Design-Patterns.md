@@ -4,24 +4,19 @@ de software.
 <BR>
 <strong>Por que usar padrões de projeto?</strong>
 <BR>
-- Primeiro para não perder tempo reinventando a roda, muitas vezes, temos problemas
-no desenvolvimento de software e podemos aplicar padrões para resolve-los.<BR>
-- Segundo: Software orientada a objeto deve ser bem-estruturado, ser simples
-e fácil de compreender e possuir qualidade.
+- Primeiro para não perder tempo reinventando a roda, muitas vezes, temos problemas no desenvolvimento de software e podemos aplicar padrões para resolve-los.<BR>
+- Segundo: Software orientada a objeto deve ser bem-estruturado, ser simples e fácil de compreender e possuir qualidade.
 <BR>
 <BR>
-Uma das maneiras de medir a qualidade de um software orientado a objetos é
-avaliar se os desenvolvedores tomaram bastante cuidado com as colaborações comuns
-entre seus objetos. Aplicar padrões de projetos durante o desenvolvimento de um
-software pode levar a uma estrutura enxuta, tornar o código mais simples e muito 
-mais compreensível do que aquelas produzidas quando estes padrões são ignorados.
+Uma das maneiras de medir a qualidade de um software orientado a objetos é avaliar se os desenvolvedores tomaram bastante cuidado com as colaborações comuns entre seus objetos. Aplicar padrões de projetos durante o desenvolvimento de um software pode levar a uma estrutura enxuta, tornar o código mais simples e muito mais compreensível do que aquelas produzidas quando estes padrões são ignorados.
 <BR>
 <BR>
 Classificaçao de Padrões de Projeto<BR> 
 Padrões de projeto diferem por sua complexidade, nível de detalhe e grau de aplicabilidade. Além disso, eles podem ser categorizados por seu
 propósito e divididos em três grupos
 <BR>
-Tabela Resumo de Padrões de Projetos:
+<BR>
+<strong>Tabela Resumo de Padrões de Projetos:</strong>
 <table>
   <tr>
     <th>Padrões Criacionais</th>
@@ -40,7 +35,7 @@ Tabela Resumo de Padrões de Projetos:
         Factory Method<BR>
         Prototype<BR>
         Singleton<BR>
-        <BR><BR><BR><BR><BR><BR>
+        <BR><BR><BR><BR><BR>
 
  </td>
     <td>
@@ -58,17 +53,17 @@ Tabela Resumo de Padrões de Projetos:
 
   </td>
     <td> 
-    Chain of Responsibility<BR>
-    Command<BR>
-    Interpreter<BR>
-    Iterator<BR>
-    Mediator<BR>
-    Memento<BR>
-    Observer<BR>
-    State<BR>
-    Strategy<BR>
-    Template Method<BR>
-    Visitor<BR>
+      Chain of Responsibility<BR>
+      Command<BR>
+      Interpreter<BR>
+      Iterator<BR>
+      Mediator<BR>
+      Memento<BR>
+      Observer<BR>
+      State<BR>
+      Strategy<BR>
+     Template Method<BR>
+     Visitor<BR>
 </td>
   </tr>
 
