@@ -72,7 +72,7 @@ Estrutura:
 A maioria dos padrões são descritos formalmente para que as pessoas possam reproduzi-los em diferentes contextos.<BR> 
 - O <strong>Propósito</strong> do padrão descreve brevemente o problema e a solução.<BR>
 - A <strong>Motivação</strong> explica a fundo o problema e a solução que o padrão torna possível.<BR>
-- As <strong>Estruturas</strong> de classes mostram cada parte do padrão e como se relacionam.<BR.
+- As <strong>Estruturas</strong> de classes mostram cada parte do padrão e como se relacionam.<BR>
 - <strong>Exemplos</strong> de código em uma das linguagens de programação populares tornam mais fácil compreender a ideia por trás do padrão.<BR>
 <BR>
 <BR>
