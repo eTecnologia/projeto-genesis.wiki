@@ -31,3 +31,23 @@ de projetos e fornecem um catálogo dos mesmos. Assim, este livro traz duas impo
 - Primeiro, mostra o papel que padrões de projetos podem exercer na arquitetura de sistemas complexos. 
 - Segundo, fornece uma referência muito prática para um conjunto de padrões muito bem concebidos que o
 desenvolvedor atuante pode aplicar na criação de suas próprias aplicações.
+<BR>
+<BR>
+Design Patterns pode aplicado a diversas linguagens de programação como PHP, Java, C#, C++ e Delphi: 
+<BR>
+<table>
+  <tr>
+    <td><img src="http://www.etecnologia.com.br/pbpengsw/PHP-8-Objects-Patterns-and-Practice.jpg"</td>
+
+    <td><img src="http://www.etecnologia.com.br/pbpengsw/first-head-design-patterns.png"</td></td>
+
+    <td><img src="http://www.etecnologia.com.br/pbpengsw/mastering-python-design-patterns.jpg"</td></td>
+
+    <td><img src="http://www.etecnologia.com.br/pbpengsw/design-patterns-in-c-sharp.jpg"</td></td>
+
+    <td><img src="http://www.etecnologia.com.br/pbpengsw/hands-on-design-patterns-with-delphi.jpg"</td>
+
+    <td><img src="http://www.etecnologia.com.br/pbpengsw/hands-on-design-pattrns-with-cplus-plus.jpg"</td>
+
+  </tr>
+</table>
