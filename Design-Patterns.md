@@ -9,6 +9,7 @@ no desenvolvimento de software e podemos aplicar padrões para resolve-los.
 - Segundo: Software orientada a objeto deve ser bem-estruturado, ser simples
 e fácil de compreender e possuir qualidade.
 <BR>
+<BR>
 <table>
   <tr>
     <th>Padrões Criacionais</th>
@@ -21,12 +22,12 @@ e fácil de compreender e possuir qualidade.
     <td>Estes padrões são voltados aos algoritmos e a designação de responsabilidades entre objetos</td>
   </tr>
   <tr>
-    <td>Abstract Factory
-        Object pool
-        Builder
-        Factory Method
-        Prototype
-        Singleton
+    <td>Abstract Factory<BR>
+        Object pool<BR>
+        Builder<BR>
+        Factory Method<BR>
+        Prototype<BR>
+        Singleton<BR>
  </td>
     <td>
         Private class data
