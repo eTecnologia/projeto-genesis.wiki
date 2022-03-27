@@ -40,6 +40,8 @@ Tabela Resumo de Padrões de Projetos:
         Factory Method<BR>
         Prototype<BR>
         Singleton<BR>
+        <BR><BR><BR><BR><BR><BR>
+
  </td>
     <td>
         Private class data<BR>
@@ -51,6 +53,9 @@ Tabela Resumo de Padrões de Projetos:
         Business Delegate<BR>
         Flyweight<BR>
         Proxy<BR>
+        <BR>
+        <BR>
+
   </td>
     <td> 
     Chain of Responsibility<BR>
