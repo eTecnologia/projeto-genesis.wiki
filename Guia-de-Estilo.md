@@ -19,7 +19,7 @@ Existem diversos Guias de Estilo no mercado, abaixo uma lista de Guias para se i
 <BR>    
 <a href="https://docs.microsoft.com/pt-br/style-guide/welcome/">Guia de Estilo da Microsoft</a>
 <BR>       
-Python: Guias de Estilo
+Python: Guias de Estilo<BR>
 <a href="https://www.python.org/dev/peps/pep-0008/" rel="nofollow">Style Guide for Python Code</a>
 <BR>
 <a href="https://google.github.io/styleguide/pyguide.html" rel="nofollow">Google Python Style Guide</a>
@@ -40,4 +40,29 @@ PHP
 <a href="http://www.phptherightway.com" rel="nofollow">PHP The Right Way</a>
 <BR> - An easy-to-read, quick reference for PHP best practices, accepted coding standards, and links to authoritative tutorials around the Web.
 <BR>
+Java
+<BR>
+<a href="https://www.oracle.com/java/technologies/javase/codeconventions-contents.html">Code Conventions for the Java</a> 
+<BR>
+<a href="https://google.github.io/styleguide/javaguide.html">Google Java Style Guide</a> 
+<BR>
+<a href="https://go.dev/doc/effective_go">Guia de Estilo da Linguagem Go</a>
+<BR>
+<a href="https://github.com/standard/standard">JavaScript Standard Style</a>
+<BR>
+<a href="https://github.com/github/rubocop-github/blob/master/STYLEGUIDE.md">Ruby Style Guide</a>
+<BR>
+<a href="https://github.com/airbnb/javascript">Airbnb’s JavaScript Style Guide</a>
+<BR>
+<a href="https://angular.io/guide/styleguide">Angular’s Style Guide</a>
+<BR>
+C
+
+
+
+
+
+
+
+https://github.com/Kristories/awesome-guidelines
   
