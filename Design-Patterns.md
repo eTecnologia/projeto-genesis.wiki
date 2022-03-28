@@ -47,7 +47,7 @@ propósito e divididos em três grupos
         <a href="https://pt.wikipedia.org/wiki/Proxy_(padr%C3%B5es_de_projeto)" target="_blank">Proxy</a><BR>
         <BR>
         <BR>
-
+        <BR>
   </td>
     <td> 
       <a href="https://pt.wikipedia.org/wiki/Chain_of_Responsibility Chain of Responsibility</a><BR>
