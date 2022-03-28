@@ -12,7 +12,7 @@ isso é importante pois ajuda a manutebilidade, e ainda aprimorar o estilo de es
 <BR>
 <strong>Para se inspirar</strong><BR>
 Existem diversos Guias de Estilo no mercado, abaixo uma lista de Guias para se inspirar:<BR><BR>
-<a href="https://google.github.io/styleguide/">Guia de Estilo do Google</a>
+<a href="https://google.github.io/styleguide/">Guia de Estilo do Google</a><BR>
 <a href="https://github.com/google/styleguide">Guia de Estilo do Google no GitHub</a>    
 <BR>
 <a href="https://help.apple.com/applestyleguide/#/apsg1eef9171">Guia de Estilo da Apple</a>
