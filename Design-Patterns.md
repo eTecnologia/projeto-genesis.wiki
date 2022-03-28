@@ -51,7 +51,7 @@ propósito e divididos em três grupos
   </td>
     <td> 
       <a href="https://pt.wikipedia.org/wiki/Chain_of_Responsibility Chain of Responsibility</a><BR>
-      <a href="https://pt.wikipedia.org/wiki/Command" target="_blank">Command<BR></a><BR>
+      <a href="https://pt.wikipedia.org/wiki/Command" target="_blank">Command</a><BR>
       <a href="https://pt.wikipedia.org/wiki/Interpreter>target="_blank">Interpreter</a><BR>
       <a href="https://pt.wikipedia.org/wiki/Iterador" target="_blank">Iterator</a><BR>
       <a href="https://pt.wikipedia.org/wiki/Mediator target="_blank">Mediator</a><BR>
