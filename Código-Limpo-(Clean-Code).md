@@ -26,7 +26,6 @@ Este livro é essencial para qualquer desenvolvedor, engenheiro de software, ger
 <BR>
 <a href="https://github.com/eTecnologia/projeto-genesis/wiki/Guia-de-Estilo" target = "_blank">Veja Guia de Estilo para Linguagens de Programação</a>
 <BR>
-<a href="https://github.com/jupeter/clean-code-php" target = "_blank">Clean Code PHP</a><BR>
 <BR>
 <strong>Vídeos:</strong><BR>
 <a href="https://www.youtube.com/watch?v=DaRpFF-di4w">Clean Code with Robert C. Marti</a>
@@ -42,6 +41,7 @@ Coletânia do Filipe Deschamps sobre Clean Code</a><BR>
 <BR>
 <a href="http://www.fabriciorissetto.com/blog/clean-code/">Clean Code - Dicas</a>
 <BR>
-<a href="https://php.com.br/42?codigo-limpo-em-php">Código limpo com PHP</a>
+<a href="https://php.com.br/42?codigo-limpo-em-php">Código Limpo com PHP</a><BR>
+<a href="https://github.com/jupeter/clean-code-php" target = "_blank">Clean Code PHP</a><BR>
 <BR>
 <a href="https://github.com/felipe-augusto/clean-code-javascript">Clean Code com Javascript (github - Felipe Augusto)</a>
