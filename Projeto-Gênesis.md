@@ -13,6 +13,11 @@
 <BR>
 <a href="https://github.com/eTecnologia/projeto-genesis/wiki/Design-Patterns">Padrões de Projetos (Design Patterns)</a>
 <BR>
+<BR>
+<a href="">Guia de Estilo (Style Guide)</a>
+<BR>
+
+
 <!--
 Contéudo:<BR>
 Revisão de Código (Code Review), Rafatoração (Refactoring), TDD, cógido Limpo (Clean Code), Arquitetura Limpa (Clean Architecture), Design Patterns, Guia de Estilo (Style Guide), Design System, SOLID, Padrão de Teste de Software, BDD, DDD, IC (Integração Contínua) , CD (Entrega Contínua), Orientação a Objetos e DevOps
