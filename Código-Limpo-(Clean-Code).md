@@ -24,7 +24,7 @@ Este livro é essencial para qualquer desenvolvedor, engenheiro de software, ger
 
 <strong>Para ir além:</strong><BR>
 <BR>
-https://github.com/eTecnologia/projeto-genesis/wiki/Guia-de-Estilo" target = "_blank">Veja Guia de Estilo para Linguagens de Programação</a>
+<a href="https://github.com/eTecnologia/projeto-genesis/wiki/Guia-de-Estilo" target = "_blank">Veja Guia de Estilo para Linguagens de Programação</a>
 <BR>
 <a href="https://github.com/jupeter/clean-code-php" target = "_blank">Clean Code PHP</a><BR>
 <BR>
