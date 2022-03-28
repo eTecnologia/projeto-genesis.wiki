@@ -28,19 +28,20 @@ Este livro é essencial para qualquer desenvolvedor, engenheiro de software, ger
 <BR>
 <a href="https://github.com/jupeter/clean-code-php" target = "_blank">Clean Code PHP</a><BR>
 <BR>
-Vídeos:<BR>
-<a href="https://www.youtube.com/watch?v=DaRpFF-di4w"><strong>Clean Code with Robert C. Marti</strong></a>
+<strong>Vídeos:</strong><BR>
+<a href="https://www.youtube.com/watch?v=DaRpFF-di4w">Clean Code with Robert C. Marti</a>
 <BR>
-<a href="https://www.youtube.com/watch?v=rkzviFgf6P"><strong>Aula #1 Clean Code na prática (Luiz)</strong></a><BR>
-<a href="https://www.youtube.com/watch?v=GDrHNqDLcXg"><strong>Aula #2 Clean Code na prática (Luiz)</strong></a><BR>
-<a href="https://www.youtube.com/watch?v=7eRPoNZjFnM"><strong>Aula #3 Clean Code na prática (Luiz)</strong></a><BR>
+<a href="https://www.youtube.com/watch?v=rkzviFgf6P">Aula #1 Clean Code na prática (Luiz)</strong></a><BR>
+<a href="https://www.youtube.com/watch?v=GDrHNqDLcXg">Aula #2 Clean Code na prática (Luiz)</strong></a><BR>
+<a href="https://www.youtube.com/watch?v=7eRPoNZjFnM">Aula #3 Clean Code na prática (Luiz)</strong></a><BR>
 <a href="https://www.youtube.com/watch?v=9w3o9NHXqu0&list=PLMdYygf53DP5Sc6yFYs6ZmjsuuA2fu0TK">
-<strong>Coletânia do Filipe Deschamps sobre Clean Code</strong></a><BR>
-Posts:<BR>
-<a href="https://balta.io/blog/clean-code"><strong>Clean Code - Guia e Exemplos em C# (André Baltieri)</strong></a>
+Coletânia do Filipe Deschamps sobre Clean Code</a><BR>
 <BR>
-<a href="http://www.fabriciorissetto.com/blog/clean-code/"><strong>Clean Code - Dicas</strong></a>
+<strong>Posts:</strong><BR>
+<a href="https://balta.io/blog/clean-code">Clean Code - Guia e Exemplos em C# (André Baltieri)</a>
 <BR>
-<a href="https://php.com.br/42?codigo-limpo-em-php"><strong>Código limpo com PHP</strong></a>
+<a href="http://www.fabriciorissetto.com/blog/clean-code/">Clean Code - Dicas</a>
 <BR>
-<a href="https://github.com/felipe-augusto/clean-code-javascript"><strong>Clean Code com Javascript (github - Felipe Augusto)</strong></a>
+<a href="https://php.com.br/42?codigo-limpo-em-php">Código limpo com PHP</a>
+<BR>
+<a href="https://github.com/felipe-augusto/clean-code-javascript">Clean Code com Javascript (github - Felipe Augusto)</a>
