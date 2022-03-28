@@ -68,7 +68,7 @@ propósito e divididos em três grupos
   </tr>
 </table>
 <BR>
-Estrutura:<BR>
+<BR>
 A maioria dos padrões são descritos formalmente para que as pessoas possam reproduzi-los em diferentes contextos, eles
 possuem a estrutura: Propósito, Motivação, Estruturas e Exemplos<BR> 
 <BR>
