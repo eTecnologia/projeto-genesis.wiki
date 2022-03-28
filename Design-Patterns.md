@@ -50,17 +50,17 @@ propósito e divididos em três grupos
 
   </td>
     <td> 
-      Chain of Responsibility<BR>
-      Command<BR>
-      Interpreter<BR>
-      <a href="https://pt.wikipedia.org/wiki/Iterador">Iterator</a><BR>
-      Mediator<BR>
-      Memento<BR>
-      Observer<BR>
-      State<BR>
-      Strategy<BR>
-     Template Method<BR>
-     <a href="https://pt.wikipedia.org/wiki/Visitor_Pattern" target="_blank">Visitor</a><BR>
+      <a href="https://pt.wikipedia.org/wiki/Chain_of_Responsibility Chain of Responsibility</a><BR>
+      <a href="https://pt.wikipedia.org/wiki/Command" target="_blank">Command<BR></a><BR>
+      <a href="https://pt.wikipedia.org/wiki/Interpreter>target="_blank">Interpreter</a><BR>
+      <a href="https://pt.wikipedia.org/wiki/Iterador" target="_blank">Iterator</a><BR>
+      <a href="https://pt.wikipedia.org/wiki/Mediator target="_blank">Mediator</a><BR>
+      <a href="https://pt.wikipedia.org/wiki/Memento_(inform%C3%A1tica) target="_blank">Memento</a><BR>
+      <a href="https://pt.wikipedia.org/wiki/Observertarget="_blank">Observer</a><BR>
+      <a href="https://pt.wikipedia.org/wiki/State" target="_blank">State</a><BR>
+      <a href="https://pt.wikipedia.org/wiki/Strategy" target="_blank">Strategy</a><BR>
+      <a href="https://pt.wikipedia.org/wiki/Template_Method" target="_blank">Method</a><BR>
+      <a href="https://pt.wikipedia.org/wiki/Visitor_Pattern" target="_blank">Visitor</a><BR>
 
 
 </td>
