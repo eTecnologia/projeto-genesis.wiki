@@ -29,25 +29,22 @@ propósito e divididos em três grupos
     <td>Estes padrões são voltados aos algoritmos e a designação de responsabilidades entre objetos</td>
   </tr>
   <tr>
-    <td>Abstract Factory<BR>
-        Object pool<BR>
-        Builder<BR>
-        Factory Method<BR>
-        Prototype<BR>
-        Singleton<BR>
+    <td>
+        <a href="https://pt.wikipedia.org/wiki/Abstract_Factory" target = "_blank">Abstract Factory</a><BR>
+        <a href="https://pt.wikipedia.org/wiki/Builder" target = "_blank">Builder</a><BR>
+        <a href="https://pt.wikipedia.org/wiki/Factory_Method" target = "_blank">Factory Method</a><BR>
+        <a href="https://pt.wikipedia.org/wiki/Prototype" target = "_blank">Prototype</a><BR>
+        <a href="https://pt.wikipedia.org/wiki/Singleton" target = "_blank">Singleton</a><BR>
         <BR><BR><BR><BR><BR>
-
  </td>
     <td>
-        Private class data<BR>
-        Adapter<BR>
-        Bridge<BR>
+        <a href="https://pt.wikipedia.org/wiki/Adapter target="_blank">Adapter</a><BR>
+        <a href="https://pt.wikipedia.org/wiki/Bridge_(padr%C3%A3o_de_projeto_de_software)"target="_blank">Bridge</a><BR>
         <a href="https://pt.wikipedia.org/wiki/Composite" target="_blank">Composite</a><BR>
-        Decorator<BR>
-        Façade (ou Facade)<BR>
-        Business Delegate<BR>
-        Flyweight<BR>
-        Proxy<BR>
+        <a href="https://pt.wikipedia.org/wiki/Decorator" target="_blank">Decorator</a><BR>
+        <a href="https://pt.wikipedia.org/wiki/Fa%C3%A7ade" target="_blank">Façade (ou Facade)</a><BR>
+        <a href="https://pt.wikipedia.org/wiki/Flyweight" target="_blank">Flyweight<BR>
+        <a href="https://pt.wikipedia.org/wiki/Proxy_(padr%C3%B5es_de_projeto)" target="_blank">Proxy</a><BR>
         <BR>
         <BR>
 
@@ -56,14 +53,16 @@ propósito e divididos em três grupos
       Chain of Responsibility<BR>
       Command<BR>
       Interpreter<BR>
-      Iterator<BR>
+      <a href="https://pt.wikipedia.org/wiki/Iterador">Iterator</a><BR>
       Mediator<BR>
       Memento<BR>
       Observer<BR>
       State<BR>
       Strategy<BR>
      Template Method<BR>
-     Visitor<BR>
+     <a href="https://pt.wikipedia.org/wiki/Visitor_Pattern" target="_blank">Visitor</a><BR>
+
+
 </td>
   </tr>
 </table>
