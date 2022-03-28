@@ -23,6 +23,8 @@ Após ler este livro os leitores saberão:
 Este livro é essencial para qualquer desenvolvedor, engenheiro de software, gerente de projeto, líder de equipes ou analistas de sistemas com interesse em construir códigos melhores.
 
 <strong>Para ir além:</strong><BR>
+<a href="https://github.com/jupeter/clean-code-php" target = "_blank">Clean Code PHP</a><BR>
+<BR>
 Vídeos:<BR>
 <a href="https://www.youtube.com/watch?v=DaRpFF-di4w"><strong>Clean Code with Robert C. Marti</strong></a>
 <BR>
