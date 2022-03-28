@@ -42,7 +42,7 @@ propósito e divididos em três grupos
         Private class data<BR>
         Adapter<BR>
         Bridge<BR>
-        Composite<BR>
+        <a href="https://pt.wikipedia.org/wiki/Composite">Composite></a><BR>
         Decorator<BR>
         Façade (ou Facade)<BR>
         Business Delegate<BR>
