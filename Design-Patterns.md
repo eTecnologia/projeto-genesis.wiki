@@ -59,10 +59,8 @@ propósito e divididos em três grupos
       <a href="https://pt.wikipedia.org/wiki/Observertarget="_blank">Observer</a><BR>
       <a href="https://pt.wikipedia.org/wiki/State" target="_blank">State</a><BR>
       <a href="https://pt.wikipedia.org/wiki/Strategy" target="_blank">Strategy</a><BR>
-      <a href="https://pt.wikipedia.org/wiki/Template_Method" target="_blank">Method</a><BR>
+      <a href="https://pt.wikipedia.org/wiki/Template_Method" target="_blank">Template Method</a><BR>
       <a href="https://pt.wikipedia.org/wiki/Visitor_Pattern" target="_blank">Visitor</a><BR>
-
-
 </td>
   </tr>
 </table>
