@@ -1,5 +1,5 @@
 <strong>Guia de Estilo (Style Guide)</strong>
-<BR>
+<BR><BR>
 O que é um Guia de Estilo?<BR>
 Guia de Estilo de Programação é um conjunto de convenções, regras e princípios sobre como escrever código para um produto de software. 
 Objetivo do Guia é criar um estilo consistente para simplificar a escrita de código e facilitar entendimento do produto de software.<BR> 
