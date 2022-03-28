@@ -19,3 +19,25 @@ Existem diversos Guias de Estilo no mercado, abaixo uma lista de Guias para se i
 <BR>    
 <a href="https://docs.microsoft.com/pt-br/style-guide/welcome/">Guia de Estilo da Microsoft</a>
 <BR>       
+Python: Guias de Estilo
+<a href="https://www.python.org/dev/peps/pep-0008/" rel="nofollow">Style Guide for Python Code</a>
+<BR>
+<a href="https://google.github.io/styleguide/pyguide.html" rel="nofollow">Google Python Style Guide</a>
+<BR>
+<a href="https://docs.python-guide.org/" rel="nofollow">The Hitchhiker's Guide to Python</a>
+<BR>
+.Net
+<BR>
+<a href="https://github.com/dotnet/standard">.NET Standard</a>
+<BR>
+<a href="https://docs.microsoft.com/en-us/dotnet/standard/security/secure-coding-guidelines" rel="nofollow">.NET Secure Coding Guidelines</a>
+<BR>
+<a href="https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines" rel="nofollow">.NET Naming Guidelines</a>
+<BR>
+PHP
+<BR>
+<a href="http://www.php-fig.org/psr/" rel="nofollow">PHP FIG - PHP Standards Recommendations </a>
+<a href="http://www.phptherightway.com" rel="nofollow">PHP The Right Way</a>
+<BR> - An easy-to-read, quick reference for PHP best practices, accepted coding standards, and links to authoritative tutorials around the Web.
+<BR>
+  
