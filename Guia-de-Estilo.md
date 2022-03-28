@@ -57,6 +57,22 @@ Java
 <a href="https://angular.io/guide/styleguide">Angular’s Style Guide</a>
 <BR>
 C
+<BR>
+<a href="https://users.ece.cmu.edu/~eno/coding/CCodingStandard.html">C Padrão de Código (Coding Standard)</a>
+<BR>
+<a href="https://en.wikibooks.org/wiki/C_Programming/Structure_and_style">C Programming/Structure and style</a>
+<BR>
+C#
+<BR>
+<a href="https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions">C# Coding Conventions</a>
+<BR>
+<a href="https://github.com/raywenderlich/c-sharp-style-guide">The Official raywenderlich.com C# Style Guide</a>
+<BR>
+<a href="https://www.dofactory.com/csharp-coding-standards">C# Coding Standards Best Practices</a>
+<BR>
+C++
+<BR>
+Google C++ Style Guide
 
 
 
