@@ -13,8 +13,7 @@
 <BR>
 <a href="https://github.com/eTecnologia/projeto-genesis/wiki/Design-Patterns">Padrões de Projetos (Design Patterns)</a>
 <BR>
-<BR>
-<a href="">Guia de Estilo (Style Guide)</a>
+<a href="https://github.com/eTecnologia/projeto-genesis/wiki/Guia-de-Estilo">Guia de Estilo (Style Guide)</a>
 <BR>
 
 
