@@ -38,7 +38,7 @@ PHP
 <BR>
 <a href="http://www.php-fig.org/psr/" rel="nofollow">PHP FIG - PHP Standards Recommendations </a>
 <a href="http://www.phptherightway.com" rel="nofollow">PHP The Right Way</a>
-<BR> - An easy-to-read, quick reference for PHP best practices, accepted coding standards, and links to authoritative tutorials around the Web.
+<BR>
 <BR>
 Java
 <BR>
