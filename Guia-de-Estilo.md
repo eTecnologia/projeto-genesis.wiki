@@ -20,13 +20,16 @@ Existem diversos Guias de Estilo no mercado, abaixo uma lista de Guias para se i
 <a href="https://docs.microsoft.com/pt-br/style-guide/welcome/">Guia de Estilo da Microsoft</a>
 <BR>       
 Python: Guias de Estilo<BR>
+<li>
 <a href="https://www.python.org/dev/peps/pep-0008/" rel="nofollow">Style Guide for Python Code</a>
 <BR>
 <a href="https://google.github.io/styleguide/pyguide.html" rel="nofollow">Google Python Style Guide</a>
 <BR>
 <a href="https://docs.python-guide.org/" rel="nofollow">The Hitchhiker's Guide to Python</a>
+</li>
 <BR>
 .Net
+<li>
 <BR>
 <a href="https://github.com/dotnet/standard">.NET Standard</a>
 <BR>
@@ -34,12 +37,15 @@ Python: Guias de Estilo<BR>
 <BR>
 <a href="https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines" rel="nofollow">.NET Naming Guidelines</a>
 <BR>
+</li>
 PHP
+<li>
 <BR>
 <a href="http://www.php-fig.org/psr/" rel="nofollow">PHP FIG - PHP Standards Recommendations </a>
 <a href="http://www.phptherightway.com" rel="nofollow">PHP The Right Way</a>
 <BR> - An easy-to-read, quick reference for PHP best practices, accepted coding standards, and links to authoritative tutorials around the Web.
 <BR>
+</li>
 Java
 <BR>
 <a href="https://www.oracle.com/java/technologies/javase/codeconventions-contents.html">Code Conventions for the Java</a> 
