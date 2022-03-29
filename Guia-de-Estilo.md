@@ -25,7 +25,7 @@ Python: Guias de Estilo<BR>
 <a href="https://google.github.io/styleguide/pyguide.html" rel="nofollow">Google Python Style Guide</a>
 <BR>
 <a href="https://docs.python-guide.org/" rel="nofollow">The Hitchhiker's Guide to Python</a>
-<BR>
+<BR><BR>
 .Net
 <BR>
 <a href="https://github.com/dotnet/standard">.NET Standard</a>
@@ -33,7 +33,7 @@ Python: Guias de Estilo<BR>
 <a href="https://docs.microsoft.com/en-us/dotnet/standard/security/secure-coding-guidelines" rel="nofollow">.NET Secure Coding Guidelines</a>
 <BR>
 <a href="https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines" rel="nofollow">.NET Naming Guidelines</a>
-<BR>
+<BR><BR>
 PHP
 <BR>
 <a href="http://www.php-fig.org/psr/" rel="nofollow">PHP FIG - PHP Standards Recommendations </a>
