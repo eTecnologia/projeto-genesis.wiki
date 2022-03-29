@@ -77,4 +77,4 @@ C++
 <a href="http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines">C++ Core Guidelines</a>
 <BR>
 SQL<BR>
-<a href="https://www.sqlstyle.guide/>SQL Style Guide</a>
+<a href="https://www.sqlstyle.guide/">SQL Style Guide</a>
