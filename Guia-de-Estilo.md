@@ -45,23 +45,23 @@ Java
 <a href="https://www.oracle.com/java/technologies/javase/codeconventions-contents.html">Code Conventions for the Java</a> 
 <BR>
 <a href="https://google.github.io/styleguide/javaguide.html">Google Java Style Guide</a> 
-<BR>
+<BR><BR>
 <a href="https://go.dev/doc/effective_go">Guia de Estilo da Linguagem Go</a>
-<BR>
+<BR><BR>
 <a href="https://github.com/standard/standard">JavaScript Standard Style</a>
-<BR>
+<BR><BR>
 <a href="https://github.com/github/rubocop-github/blob/master/STYLEGUIDE.md">Ruby Style Guide</a>
-<BR>
+<BR><BR>
 <a href="https://github.com/airbnb/javascript">Airbnb’s JavaScript Style Guide</a>
-<BR>
+<BR><BR>
 <a href="https://angular.io/guide/styleguide">Angular’s Style Guide</a>
-<BR>
+<BR><BR>
 C
 <BR>
 <a href="https://users.ece.cmu.edu/~eno/coding/CCodingStandard.html">C Padrão de Código (Coding Standard)</a>
 <BR>
 <a href="https://en.wikibooks.org/wiki/C_Programming/Structure_and_style">C Programming/Structure and style</a>
-<BR>
+<BR><BR>
 C#
 <BR>
 <a href="https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions">C# Coding Conventions</a>
@@ -69,11 +69,11 @@ C#
 <a href="https://github.com/raywenderlich/c-sharp-style-guide">The Official raywenderlich.com C# Style Guide</a>
 <BR>
 <a href="https://www.dofactory.com/csharp-coding-standards">C# Coding Standards Best Practices</a>
-<BR>
+<BR><BR>
 C++
 <BR>
 <a href="https://google.github.io/styleguide/cppguide.html">Google C++ Style Guide</a>
 <a href="http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines">C++ Core Guidelines</a>
-<BR>
+<BR><BR>
 SQL<BR>
 <a href="https://www.sqlstyle.guide/">SQL Style Guide</a>
