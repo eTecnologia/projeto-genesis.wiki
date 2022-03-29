@@ -20,7 +20,6 @@ Existem diversos Guias de Estilo no mercado, abaixo uma lista de Guias para se i
 <a href="https://docs.microsoft.com/pt-br/style-guide/welcome/">Guia de Estilo da Microsoft</a>
 <BR>       
 Python: Guias de Estilo<BR>
-<li>
 <a href="https://www.python.org/dev/peps/pep-0008/" rel="nofollow">Style Guide for Python Code</a>
 <BR>
 <a href="https://google.github.io/styleguide/pyguide.html" rel="nofollow">Google Python Style Guide</a>
