@@ -36,7 +36,7 @@ Vídeo:
 Tutoriais:
 <BR>
 <a href="https://medium.com/backticks-tildes/the-s-o-l-i-d-principles-in-pictures-b34ce2f1e898">The SOLID Principles in Pictures</a>
-<BR><BR>
+<BR>
 Java<BR>
 <a href="https://www.baeldung.com/solid-principles">A Solid Guide to SOLID Principles with Java</a>
 <BR>
