@@ -1,7 +1,7 @@
 <strong>Introdução:</strong><BR>
 Os profissionais de desenvolvimento de softwares reconhecem que a modelagem de domínios é essencial para o design de softwares. Através de modelos de domínios é possível expressar funcionalidades e traduzi-las em uma implementação de software que realmente atenda às necessidades dos clientes e usuários.<BR> 
 Contudo, existem poucos recursos práticos que explicam como incorporar uma modelagem de domínios eficiente no processo de desenvolvimento de softwares. O DDD (Domain-Driven Design) atende essa necessidade.<BR> 
-<BR><BR>
+<BR>
 <strong>O que é DDD?</strong><BR>
 “É um conjunto de princípios com foco em domínio, exploração de modelos de formas criativas e definir e falar a linguagem Ubíqua, baseado no contexto delimitado.”<BR>
 <BR>
