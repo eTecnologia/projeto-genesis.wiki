@@ -29,11 +29,13 @@ Lembre-que Nem só de conhecimento teórico vive um desenvolvedor, em software, 
 <BR><BR>
 <strong>Para ir além:</strong>
 <BR>
-Vídeo: 
+Vídeo:
+<BR> 
 <a hfef="https://www.youtube.com/watch?v=6SfrO3D4dHM">SOLID fica FÁCIL com Essas Ilustrações (Filipe Deschamps)</a>
 <BR>
 <BR>
 Tutorial:
+<BR>
 <a href="https://medium.com/backticks-tildes/the-s-o-l-i-d-principles-in-pictures-b34ce2f1e898">The SOLID Principles in Pictures</a>
 <BR><BR>
 Java:
@@ -50,8 +52,9 @@ PHP
 <a href="https://github.com/wataridori/solid-php-example">SOLID PHP Exemplos no Github (inglês)</a>
 <BR>
 <a href="https://levelup.gitconnected.com/solid-principles-simplified-php-examples-based-dc6b4f8861f6">SOLID Principles Simplified with Examples in PHP</a>
-<a href="https://www.apphp.com/tutorials/index.php?page=solid-principles-in-php-examples>SOLID Principles with PHP examples</a>
+<a href="https://www.apphp.com/tutorials/index.php?page=solid-principles-in-php-examples">SOLID Principles with PHP examples</a>
 <BR>
 C++
 <a href="http://www.vishalchovatiya.com/single-responsibility-principle-in-cpp-solid-as-a-rock/">Single Responsibility Principle in C++</a>
+<BR>
 <a href="http://codingadventures.org/2021/11/27/solid-principles-using-modern-c/">SOLID Principles in modern C++</a>
