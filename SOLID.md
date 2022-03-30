@@ -33,7 +33,6 @@ Vídeo:
 <BR> 
 <a href="https://www.youtube.com/watch?v=6SfrO3D4dHM">SOLID fica FÁCIL com Essas Ilustrações (Filipe Deschamps)</a>
 <BR>
-<BR>
 Tutorial:
 <BR>
 <a href="https://medium.com/backticks-tildes/the-s-o-l-i-d-principles-in-pictures-b34ce2f1e898">The SOLID Principles in Pictures</a>
