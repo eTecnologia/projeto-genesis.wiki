@@ -9,9 +9,7 @@ Contudo, existem poucos recursos práticos que explicam como incorporar uma mode
 Domínio é o coração do negócio. É baseado em um conjunto de ideias, conhecimento e processos de negócio. É a razão do negócio existir. Sem o domínio 
 todo o sistema, todos os processos auxiliares, não servirão para nada.<BR>
 Se uma empresa existe, é porque ela tem um “core business” e, geralmente, esse ele é composto pelo domínio principal.<BR>
-<strong>Conclusão:</strong>
-<BR> 
-Sempre que se falamos em domínio, estaremos falando da razão daquele software existir.
+<strong>Conclusão:</strong><mark> Sempre que se falamos em domínio, estaremos falando da razão daquele software existir.</mark>
 <BR><BR>
 <strong>A referência quando o assunto é DDD é o livro Eric Evans:</strong><BR>
 <img src= "http://www.etecnologia.com.br/pbpengsw/ddd-livro-pt.jpg">
