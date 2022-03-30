@@ -2,7 +2,7 @@ SOLID são 5 princípios da programação orientada a objetos que facilitam no d
 
 
 Existem muitas formas de aprender sobre SOLID, mas a principal referência é o livro: <BR>
-<img src="http://www.etecnologia.com.br/pbpengsw/hands-on-design-pattrns-with-cplus-plus.jpg">
+<img src="http://www.etecnologia.com.br/pbpengsw/principios-padroes-praticas-em-Csharp.jpg">
 
 Agile Principles, Patterns and Pratices, do Robert C. Martin. Umlivro bastante extenso, onde ele discute os princípios SOLID com um alto grau de profundidade.
 O livro contém diversos estudos de caso que ilustram os fundamentos do desenvolvimento e do projeto ágil, e mostram a evolução de modelos UML em códigos C# reais. 
