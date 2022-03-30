@@ -33,17 +33,16 @@ Vídeo:
 <BR> 
 <a href="https://www.youtube.com/watch?v=6SfrO3D4dHM">SOLID fica FÁCIL com Essas Ilustrações (Filipe Deschamps)</a>
 <BR>
-<BR>
 Tutoriais:
 <BR>
 <a href="https://medium.com/backticks-tildes/the-s-o-l-i-d-principles-in-pictures-b34ce2f1e898">The SOLID Principles in Pictures</a>
 <BR><BR>
-Java:<BR>
+Java<BR>
 <a href="https://www.baeldung.com/solid-principles">A Solid Guide to SOLID Principles with Java</a>
 <BR>
 <a href="https://www.zup.com.br/blog/design-principle-solid">SOLID Principles: melhorando o design do seu código em Java</a>
 <BR>
-C#:<BR>
+C#<BR>
 <a href="https://dotnettutorials.net/course/solid-design-principles/">SOLID Design Principles in C#</a>
 <BR>
 <a href="https://www.c-sharpcorner.com/UploadFile/damubetha/solid-principles-in-C-Sharp/">SOLID Principles In C#</a>
