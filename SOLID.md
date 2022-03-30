@@ -8,7 +8,7 @@ O SOLID é um acrônimo criado por criado por Michael Feathers a partir dos cinc
 <strong>L</strong> - Liskov Substitution Principle - Princípio da substituição de Liskov<BR>
 <strong>I</strong> - Interface Segregation Principle - Princípio da Segregação da Interface<BR>
 <strong>D</strong> - Dependency Inversion Principle - Princípio da inversão da dependência<BR>
-<BR><BR>
+<BR>
 Esses princípios ajudam escrever códigos mais limpos, separando responsabilidades, reduzindo acoplamentos, facilitando na refatoração e estimulando o reuso do código.
 <BR><BR>
 Esses princípios ainda têm como objetivo obter as vantagens da orientação a objetos através de um código de alta qualidade e permita:<BR>
@@ -16,7 +16,7 @@ Esses princípios ainda têm como objetivo obter as vantagens da orientação a 
 • Extensibilidade com o menor esforço possível<BR>
 • Reuso de código<BR>
 • Maximização do tempo de utilização do código<BR>
-<BR><BR>
+<BR>
 Existem muitas formas de aprender sobre SOLID, mas a principal referência é o livro: <BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/principios-padroes-praticas-em-Csharp.jpg">
 <BR>
