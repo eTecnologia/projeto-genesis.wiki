@@ -9,8 +9,7 @@ Resumo:
 Sempre que se falamos em domínio, estaremos falando da razão daquele software existir.
 
 <strong>A referência quando o assunto é DDD é o livro Eric Evans:</strong>
-<imagem do livro>
-
+<img src= "http://www.etecnologia.com.br/pbpengsw/ddd-livro.jpg">
 
 <strong>Resenha do Livro:</strong>
 
