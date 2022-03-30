@@ -8,10 +8,11 @@ Se uma empresa existe, é porque ela tem um “core business” e, geralmente, e
 Resumo: 
 Sempre que se falamos em domínio, estaremos falando da razão daquele software existir.
 
-<strong>A referência quando o assunto é DDD é o livro Eric Evans:</strong>
-<img src= "http://www.etecnologia.com.br/pbpengsw/ddd-livro.jpg">
-
+<strong>A referência quando o assunto é DDD é o livro Eric Evans:</strong><BR>
+<img src= "http://www.etecnologia.com.br/pbpengsw/ddd-livro-pt.jpg">
+<BR>
 <strong>Resenha do Livro:</strong>
+
 
 <strong>Para ir além:</strong>
 
