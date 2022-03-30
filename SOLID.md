@@ -2,13 +2,13 @@ SOLID são 5 princípios da programação orientada a objetos que facilitam no d
 <BR><BR>
 O SOLID é um acrônimo criado por criado por Michael Feathers a partir dos cinco primeiros princípios ("five first principles") da programação orientada à objetos identificados por Robert C. Martin no início dos anos 2000.
 <BR>
-SOLID: Os 5 princípios da Programação Orientada a Objetos
-S - Single Responsiblity Principle - Princípio da responsabilidade única
-O - Open-Closed Principle - Princípio Aberto-Fechado
-L - Liskov Substitution Principle - Princípio da substituição de Liskov
-I - Interface Segregation Principle - Princípio da Segregação da Interface
-D - Dependency Inversion Principle - Princípio da inversão da dependência
-<BR>
+<strong>SOLID: Os 5 princípios da Programação Orientada a Objetos</strong><BR>
+<strong>S</strong> - Single Responsiblity Principle - Princípio da responsabilidade única<BR>
+<strong>O</strong> - Open-Closed Principle - Princípio Aberto-Fechado<BR>
+<strong>L</strong> - Liskov Substitution Principle - Princípio da substituição de Liskov<BR>
+<strong>I</strong> - Interface Segregation Principle - Princípio da Segregação da Interface<BR>
+<strong>D</strong> - Dependency Inversion Principle - Princípio da inversão da dependência<BR>
+<BR><BR>
 Esses princípios ajudam escrever códigos mais limpos, separando responsabilidades, reduzindo acoplamentos, facilitando na refatoração e estimulando o reuso do código.
 <BR>
 Esses princípios ainda têm como objetivo obter as vantagens da orientação a objetos através de um código de alta qualidade e permita:
