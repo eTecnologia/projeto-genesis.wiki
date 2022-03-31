@@ -17,7 +17,25 @@ Se uma empresa existe, é porque ela tem um “core business” e, geralmente, e
 <strong>Resenha do Livro:</strong><BR>
 Este não é um livro sobre tecnologias específicas. Ele oferece aos leitores uma abordagem sistemática com relação ao domain-driven design, ou DDD, apresentando um conjunto abrangente de práticas ideais de design, técnicas baseadas em experiências e princípios fundamentais que facilitam o desenvolvimento de projetos de software que enfrentam domínios complexos. Reunindo práticas de design e implementação, este livro incorpora vários exemplos baseados em projetos que ilustram a aplicação do design dirigido por domínios no desenvolvimento de softwares na vida real.Com este livro em mãos, desenvolvedores orientados a objetos, analistas de sistema e designers terão a orientação de que precisam para organizar e concentrar seu trabalho, criar modelos de domínio valiosos e úteis, e transformar esses modelos em implementações de software duradouras e de alta qualidade.
 <BR><BR>
+<strong>Mais alguns livros interessantes sobre DDD:</strong>
+<BR>
+<img src="http://www.etecnologia.com.br/pbpengsw/learning-ddd-livro.png" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/practical-ddd-in-e-java.png" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/ddd-with-donet-core.png" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/implementing-ddd.png" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/ddd-distilled.png" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/ddd-using-naked-objects.png" width="128" height="188">
+<BR><BR>
 <strong>Para ir além:</strong>
-
-
-
+<BR>
+Vídeo:
+<href="https://www.youtube.com/watch?v=NzRKQXxBiq8">Vídeo sobre DDD com Wesley Willians</a> 
+<BR><BR>
+Tutoriais:
+<href="https://www.devmedia.com.br/ddd-domain-driven-design-com-net/14416"><DDD (Domain-Driven Design) com .NET</a>
+<BR>
+Este tutorial aborta dois temas importantes: DDD e Microserviços:
+<href="https://docs.microsoft.com/pt-br/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/ddd-oriented-microservice"
+Projetar um microsserviço orientado a DDD</a>
+<BR>
+<hef= "https://www.eduardopires.net.br/2016/08/ddd-nao-e-arquitetura-em-camadas/">DDD não é arquitetura em camadas</a>
