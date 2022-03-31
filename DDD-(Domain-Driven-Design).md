@@ -34,9 +34,9 @@ Vídeo:
 <BR>
 Tutoriais:
 <BR>
-<a href="https://www.devmedia.com.br/ddd-domain-driven-design-com-net/14416"><DDD (Domain-Driven Design) com .NET</a>
+<a href="https://www.devmedia.com.br/ddd-domain-driven-design-com-net/14416">DDD (Domain-Driven Design) com .NET</a>
 <BR>
-Este tutorial aborta dois temas importantes: DDD e Microserviços:<BR>
+Este tutorial aborta dois temas importantes: DDD e Microserviços:
 <a href="https://docs.microsoft.com/pt-br/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/ddd-oriented-microservice">
 Projetar um microsserviço orientado a DDD</a>
 <BR>
