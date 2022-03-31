@@ -34,6 +34,8 @@ Vídeo:
 <BR>
 Tutoriais:
 <BR>
+Um bom post sobre DDD: <a href="https://fullcycle.com.br/domain-driven-design/">O que é DDD?</a>
+<BR>
 <a href="https://www.devmedia.com.br/ddd-domain-driven-design-com-net/14416">DDD (Domain-Driven Design) com .NET</a>
 <BR>
 Este tutorial aborta dois temas importantes: DDD e Microserviços:
