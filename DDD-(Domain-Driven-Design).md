@@ -1,3 +1,10 @@
+<!--
+<strong>Por que você deve conhecer DDD?</strong>
+Se você tem como objetivo trabalhar em grande projetos de softwares onde a modelagem de dominio é extramente relevante para
+a construção do produto de software, principalmente quando o software deve ser útil, ou seja, entregar valor através do atendimento
+das necessidades do negócio, dos clientes e dos usuários, então tem conhecer DDD, além da teoria, é importante praticar, construa um projeto de aprendizado com DDD, isso vai te dar experiência prática e a possibilidade de validação do conhecimento.<BR>
+<BR>
+-->
 <strong>Introdução:</strong><BR>
 Os profissionais de desenvolvimento de softwares reconhecem que a modelagem de domínios é essencial para o design de softwares. Através de modelos de domínios é possível expressar funcionalidades e traduzi-las em uma implementação de software que realmente atenda às necessidades dos clientes e usuários.<BR> 
 Contudo, existem poucos recursos práticos que explicam como incorporar uma modelagem de domínios eficiente no processo de desenvolvimento de softwares. O DDD (Domain-Driven Design) atende essa necessidade.<BR> 
