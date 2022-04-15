@@ -7,7 +7,7 @@ A versão atual do padrão é IEEE 829-2008.
 <img scr="http://www.etecnologia.com.br/pbpengsw/Design%20Patterns-livro.png" >
 doctos-teste-de-software.png
 <BR>
-<img src="http://www.etecnologia.com.br/pbpengsw/Ddoctos-teste-de-software.png" >
+<img src="http://www.etecnologia.com.br/pbpengsw/doctos-teste-de-software.png" >
 <BR>
 **Documentação Mínima:**<BR>
 - Casos de Teste e/ou Equivalente
