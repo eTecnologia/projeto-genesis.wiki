@@ -4,7 +4,8 @@ Documentação para Teste de Software, não discutimos Teste de Software e nem s
 O Padrão IEEE 829, conhecido como o Padrão 829 para Documentação de Teste de Software, é um padrão da IEEE que especifica a forma de uso de um conjunto de documentos em oito estágios definidos de teste de software, cada estágio potencialmente produzindo seu próprio tipo de documento. O padrão define o formato desses documentos, mas não especifica se todos eles devem ser produzidos, nem inclui quaisquer regras e/ou critério de conteúdo para esses documentos.
 A versão atual do padrão é IEEE 829-2008.
 <BR>
-<img scr="http://www.etecnologia.com.br/pbpengsw/doctos-teste-de-software.png" >
+<img scr="http://www.etecnologia.com.br/pbpengsw/Design%20Patterns-livro.png" >
+doctos-teste-de-software.png
 <BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/Design%20Patterns-livro.png" >
 <BR>
