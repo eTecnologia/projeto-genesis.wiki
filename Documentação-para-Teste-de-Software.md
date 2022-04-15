@@ -13,8 +13,8 @@ A versão atual do padrão é IEEE 829-2008.
 - Log de Teste (automatizado)
 <BR>
 Para maioria dos ciclos de desenvolvimento esses documentos são suficientes para realizar os testes de software com eficiência e eficácia. Contudo, acrescento a Política de Teste como um documento definir o objetivo do teste e nortear as atividades de teste de produto de software
-<BR>
-<strong>Para ir além:<BR></strong><BR>
+<BR><BR>
+<strong>Para ir além:<BR></strong>
 <a href="https://pt.wikipedia.org/wiki/Teste_de_software" targer = "_blank">Teste de Software</a>
 
 
