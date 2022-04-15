@@ -16,7 +16,8 @@ A versão atual do padrão é IEEE 829-2008.
 Para maioria dos ciclos de desenvolvimento esses documentos são suficientes para realizar os testes de software com eficiência e eficácia. Contudo, acrescento a Política de Teste como um documento definir o objetivo do teste e nortear as atividades de teste de produto de software
 <BR><BR>
 <strong>Para ir além:<BR></strong>
-<a href="https://pt.wikipedia.org/wiki/Teste_de_software" targer = "_blank">Teste de Software</a>
+<a href="https://pt.wikipedia.org/wiki/Teste_de_software" target = "_blank">Teste de Software</a><BR>
+<a href="https://en.wikipedia.org/wiki/ISO/IEC_29119" target = "_blank">ISO 29119 - Teste de Software</a>
 
 
 
