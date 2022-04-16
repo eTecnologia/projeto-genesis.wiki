@@ -43,7 +43,7 @@ devem ser utilizados, isso é uma decisão da equipe de teste. Contudo, recomend
 - Relatório de Incidentes de Teste
 - Log de Teste (automatizado)
 <BR>
-Para maioria dos ciclos de desenvolvimento esses documentos são suficientes para realizar os testes de software com eficiência e eficácia. Contudo, acrescento a Política de Teste como um documento definir o objetivo do teste e nortear as atividades de teste de produto de software
+Para maioria dos ciclos de desenvolvimento esses documentos são suficientes para realizar os testes de software com eficiência e eficácia. Contudo, acrescento a <strong>Política de Teste</strong> como um documento para definição do objetivo do teste e para nortear as atividades de teste de produto de software
 <BR><BR>
 <strong>Para ir além:<BR></strong>
 <a href="https://pt.wikipedia.org/wiki/Teste_de_software" target = "_blank">Teste de Software</a><BR>
