@@ -10,9 +10,9 @@ A versão atual do padrão é IEEE 829-2008.
 IEEE 829 descreve documentos para as atividades de teste de um produto de software. Esses documentos serão usados nas atividades de planejamento, especifição e relatórios de testes.<BR>
 <BR>
 **Documentação para Teste de Software segundo IEEE 892:2008**<BR>
-• Plano Máster de Teste<BR>
-• Plano de Teste:<BR>
-  o Plano de Teste de Componente (ou de teste unitário)<BR> 
+* Plano Máster de Teste<BR>
+* Plano de Teste:<BR>
+  **o Plano de Teste de Componente (ou de teste unitário)<BR> 
   o Plano de Teste de Integração de Componentes<BR>
   o Plano de Teste de Sistema<BR> 
   o Plano de Teste de Aceitação<BR>
