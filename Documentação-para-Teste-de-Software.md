@@ -16,16 +16,16 @@ IEEE 829 descreve documentos para as atividades de teste de um produto de softwa
   o Plano de Teste de Integração de Componentes<BR>
   o Plano de Teste de Sistema<BR> 
   o Plano de Teste de Aceitação<BR>
-**Desenho (Projeto) de Teste de Aceitação, Sistema, Integração e Unitário<BR> 
-**Casos de Teste de Aceitação, Sistema, Integração e Unitário<BR> 
-**Procedimentos de Teste de Aceitação, Sistema, Integração e Unitário<BR> 
-**Relatórios de Execução dos Testes:<BR> 
+* Desenho (Projeto) de Teste de Aceitação, Sistema, Integração e Unitário<BR> 
+* Casos de Teste de Aceitação, Sistema, Integração e Unitário<BR> 
+* Procedimentos de Teste de Aceitação, Sistema, Integração e Unitário<BR> 
+* Relatórios de Execução dos Testes:<BR> 
   o Relatório de Estado de Teste:<BR>
     - Progresso<BR> 
     - Sumário<BR> 
   o Log de Teste<BR>
   o Relatório de Anomalias (antigo Relatório de Incidentes)<BR>
-**Relatório Máster de Teste:<BR> 
+* Relatório Máster de Teste:<BR> 
   o Relatório de teste de componente (ou de teste unitário)<BR>
   o Relatório de teste de integração de componentes<BR> 
   o Relatório de teste de sistema<BR> 
