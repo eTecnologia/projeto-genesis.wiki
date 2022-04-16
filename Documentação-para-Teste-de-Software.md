@@ -7,32 +7,33 @@ A versão atual do padrão é IEEE 829-2008.
 <BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/doctos-teste-de-software.png" >
 <BR>
-IEEE 829 descreve oito documentos para as atividades de teste de um produto de software. Esses documentos serão usados nas atividades de planejamento, especifição e relatórios de testes.<BR>
-O documento Plano de Teste é utilizado na tarefa de planejamento para execução do teste, no qual serão identificadas as funcionalidades a serem testadas com ênfase nas datas, pessoas envolvidas e riscos. Esse documento é de responsabilidade da equipe de testes.<BR>
-A atividade de especificação de testes é composta pelos documentos:
-- Especificação de Projeto de Teste
-- Especficicação de Caso de Teste 
-- Especificação de Procedimento de Teste<BR>
+IEEE 829 descreve documentos para as atividades de teste de um produto de software. Esses documentos serão usados nas atividades de planejamento, especifição e relatórios de testes.<BR>
 
-A Especificação de Projeto de Teste refina a abordagem apresentada no Plano de Teste, que além de identificar os casos e os procedimentos de teste, se existirem, apresenta os critérios de aprovação.<BR>
+**Documentação para Teste de Software segundo IEEE 892:2008**
+• Plano Máster de Teste
+• Plano de Teste:
+  o Plano de Teste de Componente (ou de teste unitário) 
+  o Plano de Teste de Integração de Componentes 
+  o Plano de Teste de Sistema 
+  o Plano de Teste de Aceitação
+• Desenho (Projeto) de Teste de Aceitação, Sistema, Integração e Unitário 
+• Casos de Teste de Aceitação, Sistema, Integração e Unitário 
+• Procedimentos de Teste de Aceitação, Sistema, Integração e Unitário 
+• Relatórios de Execução dos Testes: 
+  o Relatório de Estado de Teste: 
+    - Progresso 
+    - Sumário 
+  o Log de Teste
+  o Relatório de Anomalias (antigo Relatório de Incidentes)
+• Relatório Máster de Teste: 
+  o Relatório de teste de componente (ou de teste unitário)
+  o Relatório de teste de integração de componentes 
+  o Relatório de teste de sistema 
+  o Relatório de teste de aceitação 
 
-A Especificação de Caso de Teste identifica os casos de teste, com os dados de entrada, resultados esperados, ações e condições gerais para a execução do teste.
-
-A Especificação de Procedimento de Teste identifica quais serão as etapas para executar os casos de teste. A elaboração desse documento é de responsabilidade do líder da equipe de teste.<BR>
-
-Os relatórios de teste são compostos por quatro documentos: 
-- Diário de Teste 
-- Relatório de Incidente de Teste
-- Relatório-Resumo de Teste 
-- Relatório de Encaminhamento de Item de Teste.
-
-O Diário de Teste exibe os registros cronológicos dos dados relevantes relacionados com a execução dos testes.
-O Relatório de Incidente de Teste documenta qualquer evento que ocorra durante a atividade de teste e que necessite de análise posterior. No qual são relatados os erros que podem ocorrer durante da execução do teste. Esses erros podem ser causados tanto pela falha na construção do teste como por erros
-de codiificação. Após o registro de erro o relatório deverá ser enviando para o responsável pela correção.<BR>
-
-O Relatório-Resumo de Teste mostra um resumo dos resultados das atividades de teste associados com uma ou mais especificações de projeto de teste e fornece avaliações baseadas nesses resultados.
-
-O relatório de Encanhimaneto de Item de Teste identitica os itens enviados para teste no caso de quipes distintas serem responsáveis pelas tarefas de desenvolvimento e de teste. 
+<strong>Observações:</strong>
+- Plano Máster de Teste deve ser considerado como o documento estratégico e tático e os Planos de Teste os documentos operacionais da etapa de planejamento. Contudo, caso exista apenas um Plano de Teste é Plano Máster não será necessário.
+- O Relatório Máster de Teste deve ser uma integração de todos os relatórios listados.
 
 E equipe de teste deve definir quais documentos serão aplicados para fazer o teste de software, a IEEE 829 não define e nem impõem quais documentos
 devem ser utilizados, isso é uma decisão da equipe de teste. Contudo, recomendamos uma documento miníma.
@@ -40,7 +41,7 @@ devem ser utilizados, isso é uma decisão da equipe de teste. Contudo, recomend
 **Documentação Mínima:**
 - Casos de Teste e/ou Equivalente
 - Evidência de Teste (Demonstra a Execução do Teste)
-- Relatório de Incidentes de Teste
+- Relatório de AAnomalias (antigo Incidentes de Teste)
 - Log de Teste (automatizado)
 <BR>
 Para maioria dos ciclos de desenvolvimento esses documentos são suficientes para realizar os testes de software com eficiência e eficácia. Contudo, acrescento a <strong>Política de Teste</strong> como um documento para definição do objetivo do teste e para nortear as atividades de teste de produto de software
