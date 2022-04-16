@@ -13,6 +13,7 @@ A atividade de especificação de testes é composta pelos documentos:
 - Especificação de Projeto de Teste
 - Especficicação de Caso de Teste 
 - Especificação de Procedimento de Teste<BR>
+
 A Especificação de Projeto de Teste refina a abordagem apresentada no Plano de Teste, que além de identificar os casos e os procedimentos de teste, se existirem, apresenta os critérios de aprovação.<BR>
 
 A Especificação de Caso de Teste identifica os casos de teste, com os dados de entrada, resultados esperados, ações e condições gerais para a execução do teste.
