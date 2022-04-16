@@ -20,10 +20,9 @@ IEEE 829 descreve documentos para as atividades de teste de um produto de softwa
 * Casos de Teste de Aceitação, Sistema, Integração e Unitário<BR> 
 * Procedimentos de Teste de Aceitação, Sistema, Integração e Unitário<BR> 
 * Relatórios de Execução dos Testes:<BR> 
-  o Relatório de Estado de Teste:<BR>
+  o Relatório de Estado de Teste:
     - Progresso<BR> 
     - Sumário<BR>
-
   o Log de Teste<BR>
   o Relatório de Anomalias (antigo Relatório de Incidentes)<BR>
 * Relatório Máster de Teste:<BR> 
