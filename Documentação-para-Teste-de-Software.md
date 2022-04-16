@@ -12,7 +12,7 @@ IEEE 829 descreve documentos para as atividades de teste de um produto de softwa
 **Documentação para Teste de Software segundo IEEE 892:2008**<BR>
 * Plano Máster de Teste<BR>
 * Plano de Teste:<BR>
-  **o Plano de Teste de Componente (ou de teste unitário)<BR> 
+  ** Plano de Teste de Componente (ou de teste unitário)<BR> 
   o Plano de Teste de Integração de Componentes<BR>
   o Plano de Teste de Sistema<BR> 
   o Plano de Teste de Aceitação<BR>
