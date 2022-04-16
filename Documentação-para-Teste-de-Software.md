@@ -8,29 +8,29 @@ A versão atual do padrão é IEEE 829-2008.
 <img src="http://www.etecnologia.com.br/pbpengsw/doctos-teste-de-software.png" >
 <BR>
 IEEE 829 descreve documentos para as atividades de teste de um produto de software. Esses documentos serão usados nas atividades de planejamento, especifição e relatórios de testes.<BR>
-
-**Documentação para Teste de Software segundo IEEE 892:2008**
-• Plano Máster de Teste
-• Plano de Teste:
-  o Plano de Teste de Componente (ou de teste unitário) 
-  o Plano de Teste de Integração de Componentes 
-  o Plano de Teste de Sistema 
-  o Plano de Teste de Aceitação
-• Desenho (Projeto) de Teste de Aceitação, Sistema, Integração e Unitário 
-• Casos de Teste de Aceitação, Sistema, Integração e Unitário 
-• Procedimentos de Teste de Aceitação, Sistema, Integração e Unitário 
-• Relatórios de Execução dos Testes: 
-  o Relatório de Estado de Teste: 
-    - Progresso 
-    - Sumário 
-  o Log de Teste
-  o Relatório de Anomalias (antigo Relatório de Incidentes)
-• Relatório Máster de Teste: 
-  o Relatório de teste de componente (ou de teste unitário)
-  o Relatório de teste de integração de componentes 
-  o Relatório de teste de sistema 
-  o Relatório de teste de aceitação 
-
+<BR>
+**Documentação para Teste de Software segundo IEEE 892:2008**<BR>
+• Plano Máster de Teste<BR>
+• Plano de Teste:<BR>
+  o Plano de Teste de Componente (ou de teste unitário)<BR> 
+  o Plano de Teste de Integração de Componentes<BR>
+  o Plano de Teste de Sistema<BR> 
+  o Plano de Teste de Aceitação<BR>
+• Desenho (Projeto) de Teste de Aceitação, Sistema, Integração e Unitário<BR> 
+• Casos de Teste de Aceitação, Sistema, Integração e Unitário<BR> 
+• Procedimentos de Teste de Aceitação, Sistema, Integração e Unitário<BR> 
+• Relatórios de Execução dos Testes:<BR> 
+  o Relatório de Estado de Teste:<BR>
+    - Progresso<BR> 
+    - Sumário<BR> 
+  o Log de Teste<BR>
+  o Relatório de Anomalias (antigo Relatório de Incidentes)<BR>
+• Relatório Máster de Teste:<BR> 
+  o Relatório de teste de componente (ou de teste unitário)<BR>
+  o Relatório de teste de integração de componentes<BR> 
+  o Relatório de teste de sistema<BR> 
+  o Relatório de teste de aceitação<BR> 
+<BR>
 <strong>Observações:</strong>
 - Plano Máster de Teste deve ser considerado como o documento estratégico e tático e os Planos de Teste os documentos operacionais da etapa de planejamento. Contudo, caso exista apenas um Plano de Teste é Plano Máster não será necessário.
 - O Relatório Máster de Teste deve ser uma integração de todos os relatórios listados.
