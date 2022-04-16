@@ -9,12 +9,15 @@ A versão atual do padrão é IEEE 829-2008.
 <BR>
 IEEE 829 descreve oito documentos para as atividades de teste de um produto de software. Esses documentos serão usados nas atividades de planejamento, especifição e relatórios de testes.<BR>
 O documento Plano de Teste é utilizado na tarefa de planejamento para execução do teste, no qual serão identificadas as funcionalidades a serem testadas com ênfase nas datas, pessoas envolvidas e riscos. Esse documento é de responsabilidade da equipe de testes.<BR>
-A atividade de especificação de testes é composta pelos documentos Especificação de Projeto de Teste, Especficicação de Caso de Teste e Especificação de Procedimento de Teste.<BR>
+A atividade de especificação de testes é composta pelos documentos:
+- Especificação de Projeto de Teste
+- Especficicação de Caso de Teste 
+- Especificação de Procedimento de Teste<BR>
 A Especificação de Projeto de Teste refina a abordagem apresentada no Plano de Teste, que além de identificar os casos e os procedimentos de teste, se existirem, apresenta os critérios de aprovação.<BR>
 
 A Especificação de Caso de Teste identifica os casos de teste, com os dados de entrada, resultados esperados, ações e condições gerais para a execução do teste.
 
-A Especificação de Procedimento de Teste identifica quais serão as etapas para executar os casos de teste. A elaboração desse documento é de responsabilidade dos líderes da equipe de teste.<BR>
+A Especificação de Procedimento de Teste identifica quais serão as etapas para executar os casos de teste. A elaboração desse documento é de responsabilidade do líder da equipe de teste.<BR>
 
 Os relatórios de teste são compostos por quatro documentos: 
 - Diário de Teste 
