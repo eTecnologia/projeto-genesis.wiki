@@ -5,7 +5,7 @@ A IEEE 829:2008, é conhecido como um padrão para Documentação de Teste de So
 A versão atual do padrão é IEEE 829:2008.
 <BR>
 <BR>
-Visão Geral da Documentação de Teste segundo a IEEE 829:2008
+<strong>Visão Geral da Documentação de Teste segundo a IEEE 829:2008</strong>
 <BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/overview-docs-iso819-2008-g.png" >
 <BR>
@@ -33,8 +33,8 @@ IEEE 829 descreve documentos para as atividades de teste de um produto de softwa
   o Relatório de teste de sistema<BR> 
   o Relatório de teste de aceitação<BR> 
 <BR>
-<strong>Observações:</strong>
-- Plano Máster de Teste deve ser considerado como o documento estratégico e tático e os Planos de Teste os documentos operacionais da etapa de planejamento. Contudo, caso exista apenas um Plano de Teste é Plano Máster não será necessário.
+<strong>Observações:</strong><BR>
+- Plano Máster de Teste deve ser considerado como o documento estratégico e tático e os Planos de Teste os documentos operacionais da etapa de planejamento. Contudo, caso exista apenas um Plano de Teste é Plano Máster não será necessário.<BR>
 - O Relatório Máster de Teste deve ser uma integração de todos os relatórios listados.
 
 E equipe de teste deve definir quais documentos serão aplicados para fazer o teste de software, a IEEE 829:2008 não define e nem impõem quais documentos
