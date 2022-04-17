@@ -39,9 +39,7 @@ IEEE 829 descreve documentos para as atividades de teste de um produto de softwa
 <BR>
 <BR>
 E equipe de teste deve definir quais documentos serão aplicados para fazer o teste de software, a IEEE 829:2008 não define e nem impõem quais documentos
-devem ser utilizados, isso é uma decisão da equipe de teste. Contudo, recomendamos uma documento miníma.
-
-**Documentação Mínima:**
+devem ser utilizados, isso é uma decisão da equipe de teste. Contudo, recomendamos uma **Documentação Mínima:**<BR>
 - Plano de Teste
 - Casos de Teste e/ou Equivalente
 - Evidência de Teste (Demonstra a Execução do Teste)
