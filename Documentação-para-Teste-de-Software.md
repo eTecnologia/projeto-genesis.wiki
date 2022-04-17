@@ -32,7 +32,6 @@ IEEE 829 descreve documentos para as atividades de teste de um produto de softwa
   o Relatório de teste de integração de componentes<BR> 
   o Relatório de teste de sistema<BR> 
   o Relatório de teste de aceitação<BR> 
-<BR>
 <strong>Observações:</strong><BR>
 - Plano Máster de Teste deve ser considerado como o documento estratégico e tático e os Planos de Teste os documentos operacionais da etapa de planejamento. Contudo, caso exista apenas um Plano de Teste é Plano Máster não será necessário.<BR>
 - O Relatório Máster de Teste deve ser uma integração de todos os relatórios listados.
