@@ -37,10 +37,11 @@ IEEE 829 descreve documentos para as atividades de teste de um produto de softwa
 - Plano Máster de Teste deve ser considerado como o documento estratégico e tático e os Planos de Teste os documentos operacionais da etapa de planejamento. Contudo, caso exista apenas um Plano de Teste é Plano Máster não será necessário.
 - O Relatório Máster de Teste deve ser uma integração de todos os relatórios listados.
 
-E equipe de teste deve definir quais documentos serão aplicados para fazer o teste de software, a IEEE 829 não define e nem impõem quais documentos
+E equipe de teste deve definir quais documentos serão aplicados para fazer o teste de software, a IEEE 829:2008 não define e nem impõem quais documentos
 devem ser utilizados, isso é uma decisão da equipe de teste. Contudo, recomendamos uma documento miníma.
 
 **Documentação Mínima:**
+- Plano de Teste
 - Casos de Teste e/ou Equivalente
 - Evidência de Teste (Demonstra a Execução do Teste)
 - Relatório de AAnomalias (antigo Incidentes de Teste)
