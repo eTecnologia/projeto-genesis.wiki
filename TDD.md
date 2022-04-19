@@ -40,4 +40,5 @@ A terceira parte apresenta um catálogo de diferentes padrões que podem ser usa
 <a href = "https://www.youtube.com/watch?v=cqOy4efxg4Q"><strong>Como criar TDD com xUnit e .Net Core 3.0 (Vídeo-aula)</strong></a>
 <BR><BR>
 <a href = "https://youtu.be/4VmbETu-dcA?list=RDCMUC2WbG8UgpPaLcFSNJYwtPow"><strong>TDD na prática com Java usando @MockBean (Aula 1)</strong></a>
-<a href = "https://youtu.be/AGDcPgXj8BU?list=RDCMUC2WbG8UgpPaLcFSNJYwtPow"><strong>TDD na prática com Java usando @MockBean (Aula 2)</strong></a>
+<a href = "https://youtu.be/AGDcPgXj8BU?list=RDCMUC2WbG8UgpPaLcFSNJYwtPow"><strong>TDD na prática com Java usando @MockBean (Aula 2)</strong></a><BR>
+<a href = "https://github.com/PauloGoncalvesBH/aprenda-tdd-na-pratica"><strong>Tutorial: Aprenda TDD na Prática com Javascript"</strong></a>
