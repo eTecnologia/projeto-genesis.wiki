@@ -26,4 +26,6 @@ _<em breve>_
 
 <strong>Para ir além:</strong><BR>
 <a href = "https://pt.wikipedia.org/wiki/Behavior_Driven_Development" target = "_blank"><strong>Tutorial sobre BDD do Wikipedia</strong></a><BR>
-<a href = "http://broncodev.com/2016-10-11-introduzindo-o-bdd/" target = "_blank"><strong>Tutorial Introdução ao BDD (Tradução do artigo original “Introducing BDD” de Dan North</strong><BR>
+<a href = "http://broncodev.com/2016-10-11-introduzindo-o-bdd/" target = "_blank"><strong>Tutorial Introdução ao BDD (Tradução do artigo original “Introducing BDD” de Dan North)</strong><BR>
+<a href = "https://lizkeogh.com/2011/06/27/atdd-vs-bdd-and-a-potted-history-of-some-related-stuff/" target = "_blank"><strong>ATDD x BDD</strong><BR>
+
