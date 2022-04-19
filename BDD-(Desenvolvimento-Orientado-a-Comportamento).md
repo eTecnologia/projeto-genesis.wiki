@@ -1,3 +1,4 @@
+Status: Em progresso<BR><BR>
 Tudo é comportamento! BDD (Behavior Driven Development ou em português Desenvolvimento Orientado a Comportamento)<BR>
 <BR>
 BDD é uma prática de desenvolvimento de software que ajuda as equipes a concentrar seus esforços na identificação, entendimento e construção “features” que geram valor para as pessoas interessadas e ainda  garante que os requisitos sejam bem descritos, documentados e bem implementados. Geralmente praticantes de BDD usam exemplos concretos de comportamento do sistema para ajudar a entender como os requisitos geram valor ao negócio.<BR> 
