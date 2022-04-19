@@ -1,4 +1,4 @@
-TDD - Desevolvimento Guiado por Testes tem como premissa que o código deve ser continuamente testado e refatorado com objetivo de melhorar qualidade do código, reduzir defeitos (bugs) e aprimorar a escrito do código. TDD é é aplicação do conceito: "test-first".
+TDD - Desevolvimento Guiado por Testes tem como premissa que o código deve ser continuamente testado e refatorado com objetivo de melhorar qualidade do código, reduzir defeitos (bugs) e aprimorar a escrito do código. TDD é aplicação do conceito: "test-first".
 O TDD é uma técnica de desenvolvimento de software que se relaciona com o conceito de verificação e validação e se baseia em um ciclo curto de repetições:<BR> 
 <img src = "http://www.etecnologia.com.br/pbpengsw/ciclo-tdd-s60.png" title="Ciclo TDD" alt = "Ciclo TDD">
 
