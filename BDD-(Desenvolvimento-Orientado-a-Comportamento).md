@@ -3,9 +3,16 @@ Tudo é comportamento! BDD (Behavior Driven Development ou em português Desenvo
 <BR>
 BDD é uma prática de desenvolvimento de software que ajuda as equipes a concentrar seus esforços na identificação, entendimento e construção “features” que geram valor para as pessoas interessadas e ainda  garante que os requisitos sejam bem descritos, documentados e bem implementados. Geralmente praticantes de BDD usam exemplos concretos de comportamento do sistema para ajudar a entender como os requisitos geram valor ao negócio.<BR> 
 <BR>
-BDD incentiva Donos de Produtos (PO), Analistas de Negócios, Analista de Requisitos, Desenvolvedores de Software, Designers e Testadores para colaborar mais estreitamente permitindo-lhes expressar os requisitos de uma forma mais simples e testavel, de uma forma que tanto a equipe de desenvolvimento e as partes interessadas do negócio possam entender facilmente.<BR> 
+Linguagem comum e de fácil entendimento:<BR>
+BDD incentiva Donos de Produtos (PO), Analistas de Negócios, Analista de Requisitos, Desenvolvedores de Software, Designers e Testadores para colaborar mais intensamente permitindo-lhes expressar os requisitos de uma maneira mais simples e testavel, de uma forma que tanto a equipe de desenvolvimento e as partes interessadas do negócio possam entender facilmente.<BR> 
 <BR>
-Existem diversas ferramentas que suportam BDD, elas ajudarm a transformar os requisitos em testes automatizados que auxiliam a orientar o desenvolvedor, verificar o recurso e documentar o que o aplicativo faz.<BR>
+Existem diversas ferramentas que suportam BDD, elas ajudam a transformar os requisitos em testes automatizados que auxiliam a orientar o desenvolvedor, verificar o recurso e documentar o que o aplicativo faz.<BR>
+Lista de Ferramentas:<BR>
+- Cucumber
+- JBehave
+- 
+
+
 <BR>
 <strong>Benefícios do uso de BDD:</strong>
 * Documentação única e com linguagem comum para técnicos e pessoas de negócio.
