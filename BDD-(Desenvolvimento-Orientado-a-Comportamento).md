@@ -21,8 +21,8 @@ Exemplo
 
 
 <BR>
-<strong>Principios:</strong>
-O BDD tem 3 principios norteadores:
+<strong>Principios:</strong><BR>
+O BDD tem 3 principios norteadores:<BR>
 1 - <strong>O suficiente é suficiente</strong>: Não devemos automatizar tudo, mas sim tudo o que descreve o comportamento esperado do produto pelo
 cliente. O suficiente para desenvolver a solução. Mais do que isso é desperdício de esforço<BR>
 2 - <strong>Entregar valor para as pessoas interessadas</strong>: Entregue somente o que tem valor para o cliente, nada mais. Se o que estiver fazendo não agrega valor para o cliente ou não potencializar o valor entregue, pare de fazer isso.<BR>
