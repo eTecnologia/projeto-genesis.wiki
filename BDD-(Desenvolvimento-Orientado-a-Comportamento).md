@@ -1,4 +1,3 @@
-Status: Em progresso<BR><BR>
 BDD (Behavior Driven Development ou em português Desenvolvimento Orientado a Comportamento)<BR>
 <BR>
 BDD (Desenvolvimento Orientado a Comportamento) é uma prática robusta de desenvolvimento de software que propõe que construir software especificando as várias camadas de comportamento com testes automatizados seguindo o modelo _outside-in development_, ou seja, comece primeiro especificando o comportamento de uma funcionalidade e depois, especifique as classes, métodos e funções que serão necessários para implementá-la<BR>
@@ -45,17 +44,12 @@ algumas Ferramentas de automação de BDD:<BR>
 - SpecFlow
 
 <BR>
-<strong>Benefícios do uso de BDD:</strong>
+<strong>Benefícios do uso de BDD:</strong><BR>
 * Documentação única e com linguagem comum para técnicos e pessoas de negócio.
 * Estimula a colaboração para desenvolvimento de produto
 * Facilita automação de testes
 * Live Documentation (Documentação Viva) 
 * Gestão de Conhecimento
-
-Visão Geral da aplicação do BDD:
-_<em breve>_
-<BR>
-<BR>
 
 <strong>Livros de referência: Há vários livros no mercado, citamos alguns:</strong><BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/bdd-in-action-livro.png" width="128" height="188">
