@@ -57,11 +57,14 @@ _<em breve>_
 <BR>
 <BR>
 
-Livros de referência: Há vários livros no mercado, citamos alguns:
-_<em breve>_
+<strong>Livros de referência: Há vários livros no mercado, citamos alguns:</strong>
+<img src="http://www.etecnologia.com.br/pbpengsw/bdd-in-action-livro.png" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/bdd-exemplo.png" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/bdd-w-cucumber.png" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/discovery-bdd-book.jpg" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/formulation-bdd.jpg" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/cucumber-rspec-ruby.jpg" width="128" height="188">
 <BR>
-<BR>
-
 <strong>Para ir além:</strong><BR>
 <a href = "https://pt.wikipedia.org/wiki/Behavior_Driven_Development" target = "_blank"><strong>Tutorial sobre BDD do Wikipedia</strong></a><BR>
 <a href = "http://broncodev.com/2016-10-11-introduzindo-o-bdd/" target = "_blank"><strong>Tutorial Introdução ao BDD (Tradução do artigo original “Introducing BDD” de Dan North)</strong><BR>
