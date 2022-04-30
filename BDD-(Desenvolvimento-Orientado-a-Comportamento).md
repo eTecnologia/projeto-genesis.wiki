@@ -45,11 +45,11 @@ algumas Ferramentas de automação de BDD:<BR>
 
 <BR>
 <strong>Benefícios do uso de BDD:</strong><BR>
-* Documentação única e com linguagem comum para técnicos e pessoas de negócio.
-* Estimula a colaboração para desenvolvimento de produto
-* Facilita automação de testes
-* Live Documentation (Documentação Viva) 
-* Gestão de Conhecimento
+- Documentação única e com linguagem comum para técnicos e pessoas de negócio.<BR>
+- Estimula a colaboração para desenvolvimento de produto<BR>
+- Facilita automação de testes<BR>
+- Live Documentation (Documentação Viva)<BR> 
+- Gestão de Conhecimento<BR>
 
 <strong>Livros de referência: Há vários livros no mercado, citamos alguns:</strong><BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/bdd-in-action-livro.png" width="128" height="188">
