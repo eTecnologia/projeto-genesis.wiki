@@ -50,7 +50,7 @@ algumas Ferramentas de automação de BDD:<BR>
 - Facilita automação de testes<BR>
 - Live Documentation (Documentação Viva)<BR> 
 - Gestão de Conhecimento<BR>
-
+<BR>
 <strong>Livros de referência: Há vários livros no mercado, citamos alguns:</strong><BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/bdd-in-action-livro.png" width="128" height="188">
 <img src="http://www.etecnologia.com.br/pbpengsw/bdd-w-cucumber.png" width="128" height="188">
