@@ -1,6 +1,8 @@
 Status: Em progresso<BR><BR>
 BDD (Behavior Driven Development ou em português Desenvolvimento Orientado a Comportamento)<BR>
 
+BDD é uma prática de desenvolvimento de software que ajuda as equipes a concentrar seus esforços na identificação, entendimento e construção “features” que geram valor para as pessoas interessadas e ainda  garante que os requisitos sejam bem descritos, documentados e bem implementados. Geralmente praticantes de BDD usam exemplos concretos de comportamento do sistema para ajudar a entender como os requisitos geram valor ao negócio.<BR> 
+
 <strong>O que é BDD?</strong><BR>
 “Behaviour-Driven Development is about implementing an application by describing its behavior from the perspective of its stakeholders.”<BR> 
 “Desenvolvimento Orientado a Comportamento é sobre a implementação de um aplicação (software) descrevendo seu comportamento a partir da 
@@ -23,23 +25,9 @@ Apesar de o BDD ter nascido apenas como um modo de rever a nomenclatura do TDD e
 BDD é mais do que isso. Atualmente ele é uma abordagem de robusta de desenvolvimento de software (CHELIMSKY; ASTELS; DENNIS, et
 al., 2009) que propõe que desenvolver software especificando as várias camadas de comportamento com testes automatizados seguindo o modelo _outside-in development_, ou seja, comece primeiro especificando o comportamento de uma funcionalidade. Depois disso, especifique as classes e métodos que serão necessários para implementá-la.
 
-
-<Estrutura Base>
-
-Funcionalidade: <descrição da funcionalidade>
-
-Como um <usuário/ator>
-Eu quero <meta a ser alcançada>
-De modo que <a razão para alcançar a meta>
-
-Cenário: <descrição do teste>
-Dado <um estado conhecido>
-Quando <um determinado evento ocorre>
-Então <isso deve ocorrer>
-
-Exemplo
-
-
+<strong>Exemplo:</strong><BR>
+<img src="http://www.etecnologia.com.br/pbpengsw/bdd-exemplo.png">
+<BR>
 <BR>
 <strong>Principios:</strong><BR>
 O BDD tem 3 principios norteadores:<BR>
@@ -50,7 +38,7 @@ cliente. O suficiente para desenvolver a solução. Mais do que isso é desperd�
 que tenha o domínio do negócio. Não importa o nível de teste, o tipo de funcionalidade, sempre será descrito como comportamento.
 <BR>
 <BR>
-BDD é uma prática de desenvolvimento de software que ajuda as equipes a concentrar seus esforços na identificação, entendimento e construção “features” que geram valor para as pessoas interessadas e ainda  garante que os requisitos sejam bem descritos, documentados e bem implementados. Geralmente praticantes de BDD usam exemplos concretos de comportamento do sistema para ajudar a entender como os requisitos geram valor ao negócio.<BR> 
+
 <BR>
 Linguagem comum e de fácil entendimento:<BR>
 BDD incentiva Donos de Produtos (PO), Analistas de Negócios, Analista de Requisitos, Desenvolvedores de Software, Designers e Testadores para colaborar mais intensamente permitindo-lhes expressar os requisitos de uma maneira mais simples e testavel, de uma forma que tanto a equipe de desenvolvimento e as partes interessadas do negócio possam entender facilmente.<BR> 
