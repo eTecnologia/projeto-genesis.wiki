@@ -37,9 +37,6 @@ cliente. O suficiente para desenvolver a solução. Mais do que isso é desperd�
 3. <strong>Tudo é comportamento</strong>: Tudo que um software faz pode ser descrito como comportamento e explicado para qualquer pessoa
 que tenha o domínio do negócio. Não importa o nível de teste, o tipo de funcionalidade, sempre será descrito como comportamento.
 <BR>
-<BR>
-
-<BR>
 Linguagem comum e de fácil entendimento:<BR>
 BDD incentiva Donos de Produtos (PO), Analistas de Negócios, Analista de Requisitos, Desenvolvedores de Software, Designers e Testadores para colaborar mais intensamente permitindo-lhes expressar os requisitos de uma maneira mais simples e testavel, de uma forma que tanto a equipe de desenvolvimento e as partes interessadas do negócio possam entender facilmente.<BR> 
 <BR>
