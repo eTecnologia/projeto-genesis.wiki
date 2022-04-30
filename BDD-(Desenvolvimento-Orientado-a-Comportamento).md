@@ -1,14 +1,12 @@
 Status: Em progresso<BR><BR>
 BDD (Behavior Driven Development ou em português Desenvolvimento Orientado a Comportamento)<BR>
-
-BDD é uma prática de desenvolvimento de software que ajuda as equipes a concentrar seus esforços na identificação, entendimento e construção “features” que geram valor para as pessoas interessadas e ainda  garante que os requisitos sejam bem descritos, documentados e bem implementados. Geralmente praticantes de BDD usam exemplos concretos de comportamento do sistema para ajudar a entender como os requisitos geram valor ao negócio.<BR> 
-
+<BR>
+BDD (Desenvolvimento Orientado a Comportamento) é uma prática robusta de desenvolvimento de software que propõe que construir software especificando as várias camadas de comportamento com testes automatizados seguindo o modelo _outside-in development_, ou seja, comece primeiro especificando o comportamento de uma funcionalidade e depois, especifique as classes, métodos e funções que serão necessários para implementá-la<BR>
 <strong>O que é BDD?</strong><BR>
-“Behaviour-Driven Development is about implementing an application by describing its behavior from the perspective of its stakeholders.”<BR> 
-“Desenvolvimento Orientado a Comportamento é sobre a implementação de um aplicação (software) descrevendo seu comportamento a partir da 
-perspectiva das pessoas interessadas.<BR>
-– David Chelimsky, Livro: The RSpec.
- 
+Segundo David Chelimsky (Livro: The RSpec): “BDD (Desenvolvimento Orientado a Comportamento) é sobre a implementação de um aplicação (software) descrevendo seu comportamento a partir da perspectiva das pessoas interessadas.<BR>
+<BR>
+BDD ainda ajuda os desenvolvedore e equipes a concentrar seus esforços na identificação, entendimento e construção “features” que geram valor para as pessoas interessadas e ainda garante que os requisitos sejam bem descritos, documentados e bem implementados. Geralmente praticantes de BDD usam exemplos concretos de comportamento do sistema para ajudar a entender como os requisitos geram valor ao negócio.<BR> 
+<BR>
 <strong>Gênesis: Como nasceu o BDD:</strong><BR>
 O BDD (Behavior-Driven Development) foi criado por Dan North por volta de 2003. Dan North estava com dificuldades para ensinar TDD para 
 seus alunos, pois eles ficavam com dúvidas sobre por onde começar a testar, o que testar, como nomear seus testes etc.
@@ -37,7 +35,7 @@ cliente. O suficiente para desenvolver a solução. Mais do que isso é desperd�
 3. <strong>Tudo é comportamento</strong>: Tudo que um software faz pode ser descrito como comportamento e explicado para qualquer pessoa
 que tenha o domínio do negócio. Não importa o nível de teste, o tipo de funcionalidade, sempre será descrito como comportamento.
 <BR>
-Linguagem comum e de fácil entendimento:<BR>
+<strong>Linguagem comum e de fácil entendimento:<BR></strong>
 BDD incentiva Donos de Produtos (PO), Analistas de Negócios, Analista de Requisitos, Desenvolvedores de Software, Designers e Testadores para colaborar mais intensamente permitindo-lhes expressar os requisitos de uma maneira mais simples e testavel, de uma forma que tanto a equipe de desenvolvimento e as partes interessadas do negócio possam entender facilmente.<BR> 
 <BR>
 Existem diversas ferramentas que suportam BDD, elas ajudam a transformar os requisitos em testes automatizados que auxiliam a orientar o desenvolvedor, verificar o recurso e documentar o que o aplicativo faz.<BR>
@@ -45,7 +43,6 @@ algumas Ferramentas de automação de BDD:<BR>
 - Cucumber
 - JBehave
 - SpecFlow
-
 
 <BR>
 <strong>Benefícios do uso de BDD:</strong>
