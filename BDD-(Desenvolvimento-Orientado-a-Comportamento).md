@@ -1,30 +1,27 @@
 Status: Em progresso<BR><BR>
 BDD (Behavior Driven Development ou em português Desenvolvimento Orientado a Comportamento)<BR>
 
-<strong>O que é BDD?</strong>
+<strong>O que é BDD?</strong><BR>
 “Behaviour-Driven Development is about implementing an application by describing its behavior from the perspective of its stakeholders.”<BR> 
 “Desenvolvimento Orientado a Comportamento é sobre a implementação de um aplicação (software) descrevendo seu comportamento a partir da 
 perspectiva das pessoas interessadas.<BR>
-– David Chelimsky, The RSpec Book.
+– David Chelimsky, Livro: The RSpec.
  
-<strong>O Gênesis: Como nasceu o BDD:</strong>
+<strong>Gênesis: Como nasceu o BDD:</strong><BR>
 O BDD (Behavior-Driven Development) foi criado por Dan North por volta de 2003. Dan North estava com dificuldades para ensinar TDD para 
 seus alunos, pois eles ficavam com dúvidas sobre por onde começar a testar, o que testar, como nomear seus testes etc.
 <BR>
 Dan percebeu que parte do problema em entender TDD era a palavra teste em si, pois ela confundia o desenvolvedor sobre a real
-motivação por trás de TDD. A principal motivação do TDD não é testar o seu software, e sim especificá-lo com exemplos de como
-usar o seu código e deixar isso guiar o design.
+motivação por trás de TDD. A principal motivação do TDD não é testar o software, e sim especificá-lo através de comportamentos e definir seu
+design.
 
-Ao fazer TDD, o desenvolvedor está especificando o comportamento do seu software e definindo seu design. A suíte de
-testes automatizados gerada através do TDD é "apenas" uma boa consequência do processo. Baseado nessas ideias, Dan North
-sugeriu mudar a palavra de teste para comportamento (behavior).
-Para concretizar sua ideia, Dan North escreveu o JBehave, uma biblioteca de BDD em Java.
+A suíte de testes automatizados gerada através do TDD é "apenas" uma boa consequência do processo. Baseado nessas ideias, Dan North
+sugeriu mudar a palavra de teste para comportamento (behavior). Para concretizar sua ideia, Dan North escreveu o JBehave, uma biblioteca 
+de BDD em Java.
 <BR>
 Apesar de o BDD ter nascido apenas como um modo de rever a nomenclatura do TDD e o modo como se enxerga essa prática, hoje
-BDD é mais do que isso. Atualmente ele é uma abordagem de desenvolvimento de software (CHELIMSKY; ASTELS; DENNIS, et
-al., 2009) que propõe que você desenvolva seu software especificando as várias camadas de comportamento com testes
-automatizados seguindo uma abordagem de _outside-in development_. Ou seja, comece primeiro especificando o comportamento de 
-uma funcionalidade. Depois disso, especifique as classes e métodos que serão necessários para implementá-la.
+BDD é mais do que isso. Atualmente ele é uma abordagem de robusta de desenvolvimento de software (CHELIMSKY; ASTELS; DENNIS, et
+al., 2009) que propõe que desenvolver software especificando as várias camadas de comportamento com testes automatizados seguindo o modelo _outside-in development_, ou seja, comece primeiro especificando o comportamento de uma funcionalidade. Depois disso, especifique as classes e métodos que serão necessários para implementá-la.
 
 
 <Estrutura Base>
