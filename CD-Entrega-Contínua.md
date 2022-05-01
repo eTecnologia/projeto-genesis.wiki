@@ -4,6 +4,7 @@ O objetivo é criar, testar e liberar software com maior frequência e velocidad
 <BR>
 <strong>Existem diversos livros, destacamos:</strong><BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/cd-book.png" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/continuous integration an delivery.jpg" width="128" height="188">
 <BR>
 <BR>
 <strong>Para ir além:</strong><BR>
