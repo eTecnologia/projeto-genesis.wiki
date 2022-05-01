@@ -1,12 +1,12 @@
 <strong>Desmistificando os Algoritmos</strong>
 
-<strong>Por que precisamos dos Algoritmos?</strong>
+<strong>Por que precisamos dos Algoritmos?</strong><BR>
 Alguma vez você já se questionou como seu Waze (App) pode encontrar o caminho mais rápido para o seu destino, 
 a seleção de uma rota de aparentemente inúmeras possibilidades em poucos segundos? Como o número de conta de 
 cartão de crédito são protegidos quando você faz uma compra pela internet?<BR> 
 A resposta é algoritmos.<BR>
 <BR>
-<strong>O que são algoritmos?</strong>
+<strong>O que são algoritmos?</strong><BR>
 De forma simples, para facilitar o entendimento seria “um conjunto de etapas para executar uma tarefa”. 
 Geralmente nós executamos algoritmos na nossa vida diária. Nós temos um algoritmo para escovar os dentes: 
 abrir o tubo de pasta dental, pegar a escova de dentes, apertar o tubo de pasta dental sobre a escova e 
@@ -19,6 +19,7 @@ algoritmos para isso.<BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/entendendo-algoritmos-book.jpg" width="128" height="188">
 <img src="http://www.etecnologia.com.br/pbpengsw/desmiticando-algoritmos-1-book.png" width="128" height="188">
 <img src="http://www.etecnologia.com.br/pbpengsw/Algoritmos-teoria-e-pratica-book.jpg" width="128" height="188">
+<BR>
 <BR>
 <strong>Para ir além:</strong>
  
