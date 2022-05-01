@@ -7,7 +7,11 @@ CI tem diversos benefícios diretos entre eles destacamos:
 - Reduzir o tempo que leva para validar e lançar novas atualizações de software.
 
 <strong>Existem alguns livro sobre IC, destacamos:</strong><BR>
-<img src="http://www.etecnologia.com.br/pbpengsw/ic-book-mf.png" width="128" height="188"><BR>
+<img src="http://www.etecnologia.com.br/pbpengsw/ic-book-mf.png" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/continuous integration an delivery.jpg" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/learning-ic-w-jenkins.jpg" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/ic-com-jenkins.jpg" width="128" height="188">
+<BR>
 <BR>
 <strong>Para ir além:</strong><BR>
 <a href="https://martinfowler.com/articles/continuousIntegration.html" target= "_blank">Integração Contínua por Martin Fowler</a>
