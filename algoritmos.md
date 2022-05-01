@@ -16,9 +16,9 @@ Para fazer café, dirigir até ampresa onde você trabalha ou participar de uma 
 algoritmos para isso.<BR>
 <BR>
 <strong>Existe diversos livros sobre Algoritmos, destacamos:</strong><BR>
-<img src="http://www.etecnologia.com.br/pbpengsw/entendendo-algoritmos-book.jpg" width="128" height="188"><BR>
-<img src="http://www.etecnologia.com.br/pbpengsw/desmiticando-algoritmos-1-book.png" width="128" height="188"><BR>
-<img src="http://www.etecnologia.com.br/pbpengsw/Algoritmos-teoria-e-pratica-book.jpg" width="128" height="188"><BR>
+<img src="http://www.etecnologia.com.br/pbpengsw/entendendo-algoritmos-book.jpg" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/desmiticando-algoritmos-1-book.png" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/Algoritmos-teoria-e-pratica-book.jpg" width="128" height="188">
 <BR>
 <strong>Para ir além:</strong>
  
