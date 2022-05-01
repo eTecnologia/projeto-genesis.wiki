@@ -1,8 +1,6 @@
 <strong>Por que precisamos aprender Integração Contínua (IC)?</strong>
 Quando temos diversos desenvolvedores e/ou equipes trabalhando em colaboração para construir um software é imprescindível ter um mecanismo para controlar como integrar o trabalho de cada de desenvolvedor. Integração Continua (CI - Continuous Integration) é esse mecanismo que possibilita uma a integração do trabalho feito por vários desenvolvedores.
 <BR>
-
-
 <BR>
 <strong>Genesis: A origem</strong><BR>
 O termo 'Integração Contínua' originou-se com o processo de desenvolvimento da Extreme Programming (XP) de Kent Beck , como uma de suas doze práticas originais.
