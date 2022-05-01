@@ -14,8 +14,10 @@ CI tem diversos benefícios diretos entre eles destacamos:
 <BR>
 <BR>
 <strong>Para ir além:</strong><BR>
-<a href="https://martinfowler.com/articles/continuousIntegration.html" target= "_blank">Integração Contínua por Martin Fowler</a>
-<a href="https://martinfowler.com/bliki/ContinuousIntegrationCertification.html" target= "_blank">Certificação para Integração Contínua por Martin Fowler</a>
-<a href="https://www.atlassian.com/br/agile/software-development/continuous-integration" target= "_blank">Integração Contínua por Dan Radigan</a>
+Leitura essencial:<BR>
+<a href="https://martinfowler.com/articles/continuousIntegration.html" target= "_blank">Integração Contínua por Martin Fowler</a><BR>
+<a href="https://martinfowler.com/bliki/ContinuousIntegrationCertification.html" target= "_blank">Certificação para Integração Contínua por Martin Fowler</a><BR>
+Leitura recomendada:<BR>
+<a href="https://www.atlassian.com/br/agile/software-development/continuous-integration" target= "_blank">Integração Contínua por Dan Radigan</a><BR>
 
 
