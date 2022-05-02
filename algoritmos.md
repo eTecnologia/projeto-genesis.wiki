@@ -22,4 +22,11 @@ algoritmos para isso.<BR>
 <BR>
 <BR>
 <strong>Para ir além:</strong>
+<a href="https://www.youtube.com/playlist?list=PLn97Z7U6Y87-gku-T2U5BLFlqAfil5rPy" target = "_blank">Tutorial em vídeo com Prof. Guanabara
+sobre Algoritmo</a>
+<a href="https://www.udemy.com/course/logica-de-programacao-e-algoritmos-iniciante/" target = "_blank">Lógica de programação e algoritmos (Udemy)</a>
+
+
+
+
  
