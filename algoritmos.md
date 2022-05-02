@@ -21,9 +21,9 @@ algoritmos para isso.<BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/Algoritmos-teoria-e-pratica-book.jpg" width="128" height="188">
 <BR>
 <BR>
-<strong>Para ir além:</strong>
+<strong>Para ir além:</strong><BR>
 <a href="https://www.youtube.com/playlist?list=PLn97Z7U6Y87-gku-T2U5BLFlqAfil5rPy" target = "_blank">Tutorial em vídeo com Prof. Guanabara
-sobre Algoritmo</a>
+sobre Algoritmo</a><BR>
 <a href="https://www.udemy.com/course/logica-de-programacao-e-algoritmos-iniciante/" target = "_blank">Lógica de programação e algoritmos (Udemy)</a>
 
 
