@@ -1,6 +1,6 @@
 <strong>Desmistificando os Algoritmos</strong>
 
-O Gênese na jornada de um desenvolvedor de software deve ser aprender lógica de programação e algortimos.
+O Gênese, início, na jornada de um desenvolvedor de software deve ser aprender lógica de programação e algortimos.
 Antes de aprender qualquer liguagem de programação, framework ou ferramenta é importante conhecer bem a lógica
 e algortimos.
 
