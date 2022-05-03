@@ -1,6 +1,5 @@
 **O que são padrões de projeto (Design Patterns)?**<BR>
-- Padrões de projeto são soluções típicas e reusáveis para problemas comuns em desenvolvimento
-de software.
+Padrões de projeto são catálogo de soluções típicas e reusáveis para problemas comuns em desenvolvimento de software.
 <BR>
 <strong>Por que usar padrões de projeto?</strong>
 <BR>
