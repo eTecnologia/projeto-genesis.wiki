@@ -1,11 +1,11 @@
 **O que são padrões de projeto (Design Patterns)?**<BR>
 Padrões de projeto são catálogo de soluções típicas e reusáveis para problemas comuns em desenvolvimento de software.
 <BR>
+<BR>
 <strong>Por que usar padrões de projeto?</strong>
 <BR>
 - Primeiro para não perder tempo reinventando a roda, muitas vezes, temos problemas no desenvolvimento de software e podemos aplicar padrões para resolve-los.<BR>
 - Segundo: Software orientada a objeto deve ser bem-estruturado, ser simples e fácil de compreender e possuir qualidade.
-<BR>
 <BR>
 Uma das maneiras de medir a qualidade de um software orientado a objetos é avaliar se os desenvolvedores tomaram bastante cuidado com as colaborações comuns entre seus objetos. Aplicar padrões de projetos durante o desenvolvimento de um software pode levar a uma estrutura enxuta, tornar o código mais simples e muito mais compreensível do que aquelas produzidas quando estes padrões são ignorados.
 <BR>
