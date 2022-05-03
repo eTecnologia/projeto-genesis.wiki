@@ -1,5 +1,9 @@
 <strong>Desmistificando os Algoritmos</strong>
 
+O Gênese na jornada de um desenvolvedor de software deve ser aprender lógica de programação e algortimos.
+Antes de aprender qualquer liguagem de programação, framework ou ferramenta é importante conhecer bem a lógica
+e algortimos.
+
 <strong>Por que precisamos dos Algoritmos?</strong><BR>
 Alguma vez você já se questionou como seu Waze (App) pode encontrar o caminho mais rápido para o seu destino, 
 a seleção de uma rota de aparentemente inúmeras possibilidades em poucos segundos? Como o número de conta de 
