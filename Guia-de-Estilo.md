@@ -1,5 +1,5 @@
 <strong>Guia de Estilo (Style Guide)</strong><BR>
-Quando estamos desenvolvendo um software, temos que escrever programas, classes, métodos e funções entre outras coisas. Na maioria das vezes, esquecemos que outras pessoas podem ler e querer entender o nosso código, caimos na armadilha de escrever algo que legível e entendivel para demais pessoas. Neste momento percebemos que estamos precisando criar uma forma de escrever melhor nossos código para que outras pessoas sejam capazes de ler e entender o código. Essa forma de escrita é conhecida como Guia de Estilo de Programação.<BR>
+Quando estamos desenvolvendo um software, temos que escrever programas, classes, métodos e funções entre outras coisas. Na maioria das vezes, esquecemos que outras pessoas podem ler e querer entender o nosso código, caimos na armadilha de escrever algo que não legível e entendivel para demais pessoas. Neste momento percebemos que estamos precisando criar uma forma de escrever melhor nossos códigos para que outras pessoas sejam capazes de ler e entender o código. <BR> Essa forma de escrita é conhecida como Guia de Estilo de Programação.<BR>
 <BR>
 <strong>O que é um Guia de Estilo?</strong><BR>
 Guia de Estilo de Programação é um conjunto de convenções, regras e princípios sobre como escrever código para um produto de software. 
