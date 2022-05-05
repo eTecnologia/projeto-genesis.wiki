@@ -1,7 +1,7 @@
 Documentação para Teste de Software, não discutimos Teste de Software e nem se alongamos nesse tema. Contudo, quando pensamos em Ciclo de Vida de Desenvolvimento de Produto de Software é natural definirmos os artefatos (documentos) necessários para ter um ciclo consistente.
 
 **Documentação para Teste de Software:**<BR>
-A IEEE 829:2008, é conhecido como um padrão para Documentação de Teste de Software, é um documento da [IEEE](https://www.ieee.org/) que especifica a forma de uso de um conjunto de documentos em oito estágios definidos de teste de software, cada estágio potencialmente produzindo seu próprio tipo de documento. O padrão define o formato desses documentos, mas não especifica se todos eles devem ser produzidos, nem inclui quaisquer regras e/ou critério de conteúdo para esses documentos.
+A IEEE 829:2008, é conhecida como um padrão para Documentação de Teste de Software, é um documento da [IEEE](https://www.ieee.org/) que especifica a forma de uso de um conjunto de documentos em oito estágios definidos de teste de software, cada estágio potencialmente produzindo seu próprio tipo de documento. O padrão define o formato desses documentos, mas não especifica se todos eles devem ser produzidos, nem inclui quaisquer regras e/ou critério de conteúdo para esses documentos.
 A versão atual do padrão é IEEE 829:2008.
 <BR>
 <BR>
@@ -47,6 +47,10 @@ devem ser utilizados, isso é uma decisão da equipe de teste. Contudo, recomend
 <BR>
 Para maioria dos ciclos de desenvolvimento esses documentos são suficientes para realizar os testes de software com eficiência e eficácia. Contudo, acrescento a <strong>Política de Teste</strong> como um documento para definição do objetivo do teste e para nortear as atividades de teste de produto de software
 <BR><BR>
+<strong>Não existe muitos livros sobre este assunto, contudo podemos destacar:</strong><BR>
+<img src="http://www.etecnologia.com.br/pbpengsw/doc-teste-software-livro.png" width="128" height="188">
+<BR>
+<BR>
 <strong>Para ir além:<BR></strong>
 <a href="https://pt.wikipedia.org/wiki/Teste_de_software" target = "_blank">Teste de Software</a><BR>
 <a href="https://en.wikipedia.org/wiki/ISO/IEC_29119" target = "_blank">ISO 29119 - Teste de Software</a>
