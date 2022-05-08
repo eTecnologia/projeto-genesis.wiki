@@ -1,4 +1,7 @@
-<strong>Entender aquilo que deve ser feito, sem dúvida, é parte mais dificil do desenvolvimento de software</strong>, já dizia um grande guru.
+<strong>Requisitos por Exemplo (SBE)</strong><BR>
+<BR>
+Segundo F. Brooks <strong><i> “A parte mais árdua na construção de um software consiste exatamente em identificar o que construir. Nenhuma outra parte do trabalho compromete tanto o resultado do trabalho se elaborado de forma incorreta. Nenhuma outra parte oferece tanta dificuldade para efetuar correções posteriores."</i></strong><BR> 
+Um entendimento dos requisitos de software é essencial para o sucesso do desenvolvimento do software. Não importa quão bem projetado ou quão bem codificado seja, um software mal analisado e especificado frustrará o usuário.<BR>
 <BR>
 Exisem muitas forma de fazer a especificação de requisitos de software, um delas é a Especificação Por Exemplo (SBE - Specificafiont by Example).
 <BR>
@@ -16,10 +19,10 @@ Um aspecto chave da especificação por exemplo é criar uma única fonte de ver
 <BR>
 Quando aplicado às mudanças necessárias, um conjunto refinado de exemplos é efetivamente uma especificação e um teste orientado ao negócio para aceitação da funcionalidade do software. Depois que a mudança é implementada, a especificação com exemplos se torna um documento explicando a funcionalidade existente. Como a validação desses documentos é automatizada, quando são validados com frequência, esses documentos são uma fonte confiável de informações sobre a funcionalidade de negócios do software subjacente. Para distinguir esses documentos da documentação impressa típica, que rapidamente fica desatualizada, [4] um conjunto completo de especificações com exemplos é chamado de Documentação Viva. [1]
 <BR>
-<strong>Principais práticas</strong> 
+<strong>Principais práticas</strong><BR> 
 As equipes que aplicam a Especificação por exemplo com sucesso geralmente aplicam os seguintes padrões de processo: [1]
 <BR>
-<strong>Derivando o escopo das metas
+<strong>Derivando o escopo das metas</strong>
 Especificar de forma colaborativa - por meio de workshops de especificação de toda a equipe, reuniões menores ou revisões por teleconferência
 Ilustrando requisitos usando exemplos
 Especificações de refinamento
@@ -28,15 +31,15 @@ Validar o software subjacente com frequência usando os testes
 Evoluindo um sistema de documentação a partir de especificações com exemplos para apoiar o desenvolvimento futuro
 As equipes de software que aplicam a especificação por exemplo dentro de uma estrutura Scrum normalmente gastam de 5% a 10% de seu tempo refinando o backlog do produto, incluindo a especificação colaborativa, ilustrando requisitos usando exemplos e refinando exemplos. [3]
 <BR>
-<strong>Mapeamento de exemplo</strong> 
+<strong>Mapeamento de exemplo</strong><BR> 
 O mapeamento de exemplo é uma técnica simples que pode orientar a conversa e derivar critérios de aceitação em pouco tempo. O processo divide as histórias em Regras e Exemplos documentados na forma de especificação por exemplo, e é uma técnica amplamente utilizada na esfera BDD. [5]<BR>
 <BR>
-<strong>Aplicabilidade</strong> 
+<strong>Aplicabilidade</strong><BR> 
 A especificação por exemplo se aplica a projetos com complexidade organizacional e de domínio suficiente para causar problemas na compreensão ou comunicação de requisitos de uma perspectiva de domínio de negócios. Não se aplica a problemas puramente técnicos ou onde a complexidade chave não está na compreensão ou comunicação do conhecimento. Existem usos documentados dessa abordagem em domínios, incluindo banco de investimento, negociação financeira, seguros, reserva de passagens aéreas, jogos on-line e comparação de preços. [1] Uma abordagem semelhante também está documentada em um projeto de simulação de usina nuclear. [3]<BR>
 <BR>
 Testes baseados em exemplos compartilhados se encaixam melhor na categoria de testes projetados para dar suporte a uma equipe enquanto entregam software de uma perspectiva de negócios (consulte Agile Testing Quadrants [6] ) - garantindo que o produto certo seja construído. Eles não substituem os testes que analisam um sistema de software de uma perspectiva puramente técnica (aqueles que avaliam se um produto é construído da maneira correta, como testes de unidade, componentes ou testes de integração técnica) ou testes que avaliam um produto depois de desenvolvido (como testes de penetração de segurança).<BR>
 <BR>
-<strong>História</strong> 
+<strong>História</strong><BR> 
 O uso documentado mais antigo de exemplos realistas como uma única fonte de verdade, requisitos e testes automatizados em projetos de software é o projeto WyCash+, descrito por Ward Cunningham no artigo A Pattern Language of Competitive Development [7] [8] em 1996. name Specification by Example foi cunhado por Martin Fowler em 2004. [9]<BR>
 <BR>
 A especificação por exemplo é uma evolução da prática Customer Test [10] de Extreme Programming proposta por volta de 1997 e a ideia da Ubiquitous Language [11] do design orientado a domínio de 2004, usando a ideia de testes de caixa preta como requisitos descritos por Weinberg e Gause [12] em 1989.<BR>
