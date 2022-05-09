@@ -59,7 +59,7 @@ A aplicação bem-sucedida da especificação por exemplo em projetos de grande 
 <strong>Livros de Referência</strong><BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/sbe-book.jpg" width="128" height="188">
 <img src="http://www.etecnologia.com.br/pbpengsw/writing-gre-spect-use-sbe.jpg" width="128" height="188">
-<img src="http://www.etecnologia.com.br/pbpengsw/ibridging-the-comm-sbe.jpg" width="128" height="188">
+<img src="http://www.etecnologia.com.br/pbpengsw/bridging-the-comm-sbe.jpg" width="128" height="188">
 <BR>
 Fonte:<BR> 
 https://en.wikipedia.org/wiki/Specification_by_example
