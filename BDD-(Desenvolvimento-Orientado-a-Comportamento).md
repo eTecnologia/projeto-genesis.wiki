@@ -26,7 +26,7 @@ al., 2009) que propõe que desenvolver software especificando as várias camadas
 <img src="http://www.etecnologia.com.br/pbpengsw/bdd-exemplo.png">
 <BR>
 <BR>
-<strong>Principios:</strong><BR>
+<strong>Princípios:</strong><BR>
 O BDD tem 3 principios norteadores:<BR>
 1 - <strong>O suficiente é suficiente</strong>: Não devemos automatizar tudo, mas sim tudo o que descreve o comportamento esperado do produto pelo
 cliente. O suficiente para desenvolver a solução. Mais do que isso é desperdício de esforço<BR>
