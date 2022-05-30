@@ -48,7 +48,7 @@ devem ser utilizados, isso é uma decisão da equipe de teste. Contudo, recomend
 Para maioria dos ciclos de desenvolvimento esses documentos são suficientes para realizar os testes de software com eficiência e eficácia. Contudo, acrescento a <strong>Política de Teste</strong> como um documento para definição do objetivo do teste e para nortear as atividades de teste de produto de software
 <BR><BR>
 <strong>Não existe muitos livros sobre este assunto, contudo podemos destacar:</strong><BR>
-<img src="http://www.etecnologia.com.br/pbpengsw/doc-teste-software-livro.png" width="128" height="188">
+<a href="https://amzn.to/3LUDQdy" target = "_blank"><img src="http://www.etecnologia.com.br/pbpengsw/doc-teste-software-livro.png" width="228" height="288"></a>
 <BR>
 <BR>
 <strong>Para ir além:<BR></strong>
