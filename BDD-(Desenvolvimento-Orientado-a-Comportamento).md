@@ -56,7 +56,7 @@ algumas Ferramentas de automação de BDD:<BR>
 <a href = "https://amzn.to/3wZoRKW" _target = "blank"><img src="http://www.etecnologia.com.br/pbpengsw/bdd-w-cucumber.png" width="128" height="188"></a>
 <a href = "https://amzn.to/3t6StDQ" _target = "blank"><img src="http://www.etecnologia.com.br/pbpengsw/discovery-bdd-book.jpg" width="128" height="188"></a>
 <a href = "https://amzn.to/3M28rpm" _target = "blank"><img src="http://www.etecnologia.com.br/pbpengsw/formulation-bdd.jpg" width="128" height="188"></a>
-<a href = "https://amzn.to/3wWJpmi" _target = "blank"><img src="http://www.etecnologia.com.br/pbpengsw/cucumber-rspec-ruby.jpg" width="128" height="188"></a>
+<a href = "https://amzn.to/3M2iZVu" _target = "blank"><img src="http://www.etecnologia.com.br/pbpengsw/cucumber-rspec-ruby.jpg" width="128" height="188"></a>
 <BR>
 <BR>
 <strong>Para ir além:</strong><BR>
