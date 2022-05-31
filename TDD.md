@@ -8,7 +8,7 @@ O livo de refência: TDD Desenvolvimento Guiado por Testes do Kent Beck (Criador
 
 Mas, o livro que recomendamos é o <strong>Test-Driven Development by Example</strong> do Kent Beck, em inglês:
 <BR>
-<img src="http://www.etecnologia.com.br/pbpengsw/tdd-by-example-livro.png">
+<a href = "https://amzn.to/3GvodIm" _target = "blank"><img src="http://www.etecnologia.com.br/pbpengsw/tdd-by-example-livro.png"></a>
 <BR>
 <strong>Resenha do Livro:</strong>
 <BR>
