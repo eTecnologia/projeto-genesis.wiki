@@ -1,12 +1,12 @@
 <strong>Desmistificando os Algoritmos</strong>
 
-O Gênese, início, na jornada de um desenvolvedor de software deve ser aprender lógica de programação e algortimos.
+O Gênese, início, na jornada de aprendizado de um desenvolvedor de software, ele deve ser aprender lógica de programação e algortimos.
 Antes de aprender qualquer liguagem de programação, framework ou ferramenta é importante conhecer bem a lógica
-e algortimos.
+e algoritmos.
 
 <strong>Por que precisamos dos Algoritmos?</strong><BR>
-Alguma vez você já se questionou como seu Waze (App) pode encontrar o caminho mais rápido para o seu destino, 
-a seleção de uma rota de aparentemente inúmeras possibilidades em poucos segundos? Como o número de conta de 
+Alguma vez você já se questionou como o Waze (App) pode encontrar o caminho mais rápido para o seu destino, 
+a seleção da melhor rota, considerando que existem inúmeras possibilidades, em poucos segundos? Como o número de conta de 
 cartão de crédito são protegidos quando você faz uma compra pela internet?<BR> 
 A resposta é algoritmos.<BR>
 <BR>
@@ -20,9 +20,8 @@ Para fazer café, dirigir até ampresa onde você trabalha ou participar de uma 
 algoritmos para isso.<BR>
 <BR>
 <strong>Existe diversos livros sobre Algoritmos, destacamos:</strong><BR>
-<img src="http://www.etecnologia.com.br/pbpengsw/entendendo-algoritmos-book.jpg" width="128" height="188">
-<img src="http://www.etecnologia.com.br/pbpengsw/desmiticando-algoritmos-1-book.png" width="128" height="188">
-<img src="http://www.etecnologia.com.br/pbpengsw/Algoritmos-teoria-e-pratica-book.jpg" width="128" height="188">
+<a href = "https://amzn.to/3NcIEME" target = "_blank" ><img src="http://www.etecnologia.com.br/pbpengsw/entendendo-algoritmos-book.jpg" width="128" height="188"></a>
+<a href = "https://amzn.to/3NcIEME" target = "_blank" ><img src="http://www.etecnologia.com.br/pbpengsw/Algoritmos-teoria-e-pratica-book.jpg" width="128" height="188"></a>
 <BR>
 <BR>
 <strong>Para ir além:</strong><BR>
