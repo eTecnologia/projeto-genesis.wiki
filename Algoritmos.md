@@ -19,7 +19,7 @@ movimentá-la para cima e para baixo durante N segundos etc.
 Para fazer café, dirigir até ampresa onde você trabalha ou participar de uma reunião remota, teremos
 algoritmos para isso.<BR>
 <BR>
-<strong>Existe diversos livros sobre Algoritmos, destacamos:</strong><BR>
+<strong>Existem diversos livros sobre Algoritmos, destacamos:</strong><BR>
 <a href = "https://amzn.to/3NcIEME" target = "_blank" ><img src="http://www.etecnologia.com.br/pbpengsw/entendendo-algoritmos-book.jpg" width="128" height="188"></a>
 <a href = "https://amzn.to/3NcIEME" target = "_blank" ><img src="http://www.etecnologia.com.br/pbpengsw/Algoritmos-teoria-e-pratica-book.jpg" width="128" height="188"></a>
 <BR>
