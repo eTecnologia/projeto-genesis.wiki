@@ -1,6 +1,6 @@
 <strong>Desmistificando os Algoritmos</strong>
 
-O Gênese, início, na jornada de aprendizado de um desenvolvedor de software, é o aprendizado de lógica de programação e algortimos.
+O Gênese, início, na jornada de aprendizado de um desenvolvedor de software, é o aprendizado de lógica de programação e algoritmos.
 Antes de aprender qualquer linguagem de programação, framework ou ferramenta é importante conhecer bem a lógica
 e algoritmos.
 
@@ -15,8 +15,8 @@ De forma simples, para facilitar o entendimento seria “um conjunto de etapas p
 Geralmente nós executamos algoritmos na nossa vida diária. Nós temos um algoritmo para escovar os dentes: 
 abrir o tubo de pasta dental, pegar a escova de dentes, apertar o tubo de pasta dental sobre a escova e 
 aplicar a quantidade necessária de dentifrício, fechar o tubo, colocar a escova em um quadrante da boca, 
-movimentá-la para cima e para baixo durante N segundos etc. 
-Para fazer café, dirigir até ampresa onde você trabalha ou participar de uma reunião remota, teremos
+movimentá-la para cima e para baixo durante alguns segundos etc. 
+Para fazer café, dirigir até a empresa onde você trabalha ou participar de uma reunião remota, teremos
 algoritmos para isso.<BR>
 <BR>
 <strong>Existem diversos livros sobre Algoritmos, destacamos:</strong><BR>
