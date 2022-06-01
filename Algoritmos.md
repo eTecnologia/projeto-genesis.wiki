@@ -21,7 +21,7 @@ algoritmos para isso.<BR>
 <BR>
 <strong>Existem diversos livros sobre Algoritmos, destacamos:</strong><BR>
 <a href = "https://amzn.to/3NcIEME" target = "_blank" ><img src="http://www.etecnologia.com.br/pbpengsw/entendendo-algoritmos-book.jpg" width="128" height="188"></a>
-<a href = "https://amzn.to/3NcIEME" target = "_blank" ><img src="http://www.etecnologia.com.br/pbpengsw/Algoritmos-teoria-e-pratica-book.jpg" width="128" height="188"></a>
+<a href = "https://amzn.to/3m2KcwP" target = "_blank" ><img src="http://www.etecnologia.com.br/pbpengsw/Algoritmos-teoria-e-pratica-book.jpg" width="128" height="188"></a>
 <BR>
 <BR>
 <strong>Para ir além:</strong><BR>
