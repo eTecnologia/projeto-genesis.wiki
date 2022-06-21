@@ -1,8 +1,10 @@
 **Evolução do Caso de Uso (Use Case)**
 <BR>
+<BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/evolução do casos de uso-v1.png" >
 <BR>
 **O que é o Caso de Uso 2.0?**
+<BR>
 <BR>
 **Definição do Caso de Uso:**
 Caso de uso: Um caso de uso é todas as maneiras de usar um sistema para atingir um objetivo específico para um usuário específico. Juntos, o conjunto de todos os casos de uso fornece todas as maneiras úteis de usar o sistema e ilustra o valor que ele fornecerá.
