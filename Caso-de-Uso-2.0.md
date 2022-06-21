@@ -14,6 +14,7 @@ Caso de uso: Um caso de uso é todas as maneiras de usar um sistema para atingir
 **Nova definição do Caso de Uso 2.0**<BR>
 Caso de uso 2.0 (Use-Case 2.0): Uma prática escalável e ágil que usa casos de uso para capturar um conjunto de requisitos e conduzir o desenvolvimento incremental de um sistema para atendê-los.
 <BR>
+<BR>
 O Use-Case 2.0 impulsiona o desenvolvimento de um sistema, primeiro ajudando você a entender como o sistema será usado e, em seguida, ajudando você a desenvolver um sistema apropriado para dar suporte aos usuários. Ele pode ser usado juntamente com as práticas técnicas e de gerenciamento escolhidas para apoiar o desenvolvimento bem-sucedido de software e outras formas de sistema. Como você verá, o Use-Case 2.0 é:
 * Leve
 * Escalável
@@ -30,7 +31,7 @@ O Caso de Uso 2.0 existe como uma prática comprovada e bem definida. Embora o t
 <BR>
 <strong>Princípios:</strong>
 <BR>
-<img src="http://www.etecnologia.com.br/pbpengsw/principios-caso-de-uso-1a3.png">
+<img src="http://www.etecnologia.com.br/pbpengsw/principios-caso-de-uso-1a3.png" width="428" height="488">
 <BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/principios-caso-de-uso-4a6.png">
 <BR>
