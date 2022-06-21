@@ -31,7 +31,7 @@ O Caso de Uso 2.0 existe como uma prática comprovada e bem definida. Embora o t
 <BR>
 <strong>Princípios:</strong>
 <BR>
-<img src="http://www.etecnologia.com.br/pbpengsw/principios-caso-de-uso-1a3.png" width="428" height="488">
+<img src="http://www.etecnologia.com.br/pbpengsw/principios-caso-de-uso-1a3.png">
 <BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/principios-caso-de-uso-4a6.png">
 <BR>
@@ -41,6 +41,3 @@ O Caso de Uso 2.0 existe como uma prática comprovada e bem definida. Embora o t
 <a href="https://www.ivarjacobson.com/taxonomy/term/276">Guia do Caso de Uso 2.0</a> 
 <BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/capa_guia_use-case_2.0.png" width="228" height="288">
-
-
-
