@@ -7,17 +7,18 @@
 **O que é o Caso de Uso 2.0?**
 <BR>
 <BR>
-**Definição do Caso de Uso:**
+**Definição do Caso de Uso:**<BR>
 Caso de uso: Um caso de uso é todas as maneiras de usar um sistema para atingir um objetivo específico para um usuário específico. Juntos, o conjunto de todos os casos de uso fornece todas as maneiras úteis de usar o sistema e ilustra o valor que ele fornecerá.
 <BR>
-**Nova definição do Caso de Uso 2.0**
+<BR>
+**Nova definição do Caso de Uso 2.0**<BR>
 Caso de uso 2.0 (Use-Case 2.0): Uma prática escalável e ágil que usa casos de uso para capturar um conjunto de requisitos e conduzir o desenvolvimento incremental de um sistema para atendê-los.
 <BR>
 O Use-Case 2.0 impulsiona o desenvolvimento de um sistema, primeiro ajudando você a entender como o sistema será usado e, em seguida, ajudando você a desenvolver um sistema apropriado para dar suporte aos usuários. Ele pode ser usado juntamente com as práticas técnicas e de gerenciamento escolhidas para apoiar o desenvolvimento bem-sucedido de software e outras formas de sistema. Como você verá, o Use-Case 2.0 é:
-• Leve
-• Escalável
-• Versátil
-• Fácil de usar
+* Leve
+* Escalável
+* Versátil
+* Fácil de usar
 
 Os casos de uso deixam claro o que um sistema fará e, por omissão intencional, o que não fará.
 Eles permitem a previsão eficaz, gerenciamento de escopo e desenvolvimento incremental de sistemas de qualquer tipo e tamanho. Eles têm sido usados para conduzir o desenvolvimento de sistemas de software desde sua introdução inicial na OOPSLA em 1987. Ao longo dos anos, eles se tornaram a base para muitos métodos diferentes e parte integrante da Unified Modeling Language. Eles são usados em muitos contextos e ambientes diferentes e por muitos tipos diferentes de equipe. Por exemplo, os casos de uso podem ser benéficos tanto para pequenas equipes de desenvolvimento ágil que produzem aplicativos com uso intensivo de usuários quanto para grandes projetos que produzem sistemas complexos de sistemas interconectados, como sistemas corporativos, linhas de produtos e sistemas na nuvem.
