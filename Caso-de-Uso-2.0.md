@@ -26,6 +26,9 @@ A abordagem de caso de uso tem um escopo muito mais amplo do que apenas a captur
 
 O Caso de Uso 2.0 existe como uma prática comprovada e bem definida. Embora o termo Caso de Uso 2.0 sugira uma nova versão de casos de uso, ele não se refere a uma atualização da Unified Modeling Language, mas sim a mudanças cumulativas na forma como desenvolvedores de software e analistas de negócios aplicam casos de uso. Um caso de uso ainda é um caso de uso, mas as formas como os apresentamos, abordamos e gerenciamos evoluíram para serem mais eficazes. As mudanças não são teóricas, mas sim pragmáticas baseadas em 20 anos de experiência em todo o mundo e em todas as áreas de desenvolvimento de software.
 <BR>
+<BR>
+<D>Princípios:</D>
+<BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/principios-caso-de-uso-1a3.png">
 <BR>
 <img src="http://www.etecnologia.com.br/pbpengsw/principios-caso-de-uso-4a6.png">
@@ -34,7 +37,7 @@ O Caso de Uso 2.0 existe como uma prática comprovada e bem definida. Embora o t
 <BR>
 <a href="https://www.ivarjacobson.com/taxonomy/term/276">Guia do Caso de Uso 2.0</a> 
 <BR>
-<img src="http://www.etecnologia.com.br/pbpengsw/capa_guia_use-case_2.0.png" >
+<img src="http://www.etecnologia.com.br/pbpengsw/capa_guia_use-case_2.0.png" width="228" height="288">
 
 
 
