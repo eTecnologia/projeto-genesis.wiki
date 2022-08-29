@@ -42,7 +42,7 @@ devem ser utilizados, isso é uma decisão da equipe de teste. Contudo, recomend
 - Plano de Teste<BR>
 - Casos de Teste e/ou Equivalente<BR>
 - Evidência de Teste (Demonstra a Execução do Teste)<BR>
-- Relatório de AAnomalias (antigo Incidentes de Teste)<BR>
+- Relatório de Anomalias (antigo Relatório de Incidentes de Teste)<BR>
 - Log de Teste (automatizado)<BR>
 <BR>
 Para maioria dos ciclos de desenvolvimento esses documentos são suficientes para realizar os testes de software com eficiência e eficácia. Contudo, acrescento a <strong>Política de Teste</strong> como um documento para definição do objetivo do teste e para nortear as atividades de teste de produto de software
