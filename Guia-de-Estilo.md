@@ -81,6 +81,6 @@ SQL<BR>
 <BR>
 <BR>
 <B>DART</B><BR>
-<a href="https://dart.dev/guides/language/effective-dart/style" target = "_blank"><B>DART Style Guide</B></a>
+<a href="https://dart.dev/guides/language/effective-dart/style" target = "_blank">DART Style Guide</a>
 
 
