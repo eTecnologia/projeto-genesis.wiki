@@ -80,7 +80,7 @@ SQL<BR>
 <a href="https://www.sqlstyle.guide/">SQL Style Guide</a>
 <BR>
 <BR>
-<B>DART</B>
-<a href="https://dart.dev/guides/language/effective-dart/style" target = "_blank"><B>DART</B></a>
+<B>DART</B><BR>
+<a href="https://dart.dev/guides/language/effective-dart/style" target = "_blank"><B>DART Style Guide</B></a>
 
 
