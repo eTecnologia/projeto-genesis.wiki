@@ -23,7 +23,7 @@ BDD é mais do que isso. Atualmente ele é uma abordagem de robusta de desenvolv
 al., 2009) que propõe que desenvolver software especificando as várias camadas de comportamento com testes automatizados seguindo o modelo _outside-in development_, ou seja, comece primeiro especificando o comportamento de uma funcionalidade. Depois disso, especifique as classes e métodos que serão necessários para implementá-la.
 
 <strong>Exemplo:</strong><BR>
-<img src="http://www.etecnologia.com.br/pbpengsw/bdd-exemplo.png">
+<img src="http://www.etecnologia.com.br/pbpengsw/bdd-exemplo1.png">
 <BR>
 <BR>
 <strong>Princípios:</strong><BR>
