@@ -1,9 +1,8 @@
 ## Documentação de Software
 
-Documentação de Software:
 A documentação é uma parte integrante do desenvolvimento de software, juntamente com a codificação e testes. Ela é essencial para o entendimento do que fazer, compartilhar e transferir conhecimento e facilita a melhoria e evolução do produto de software durante o ciclo de vida.
 
-**O que é Documentação de Software?**
+**O que é Documentação de Software? **<BR>
 É todo documento, modelo, fluxos, especificação técnicas/funcionais regras de negócio e declarações que ajudam entender "o que" software deve fazer para gerar valor para as pessoas.
 A documentação ainda abrange manuais técnicos e de uso, scripts de configuração e instalação e principalmente comentários no código fonte.
 
