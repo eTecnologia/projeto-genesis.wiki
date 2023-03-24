@@ -13,7 +13,7 @@ Aplicação: Spike pode ser aplicado de diversas maneiras:
 **Classificação:**
 É possível classificar os spikes técnicos e funcionais: 
 - O spike técnico geralmente é usado para avaliar o impacto que uma nova tecnologia tem sobre a implementação atual ou para resolver problemas exclusivamente técnicos. 
-Um spike funcional normalmente é usado para determinar a interação com um novo recurso ou implementação, validação de regras de negócio e/ou validação de funcionalidades.
+- Um spike funcional normalmente é usado para determinar a interação com um novo recurso ou implementação, validação de regras de negócio e/ou validação de funcionalidades.
 
 **Recomendações:**
 - Em um ambiente ágil usando o Scrum, recomendação que a implementação do Spike caiba em uma Sprint.
