@@ -4,6 +4,7 @@ Podemos dividir os artefatos em três partes: Entrada, Intermediário e Saída.
 <b>Artefato de Entrada:</b><BR>
 Documento(s), modelo(s) ou objeto(s) que descreve o que deve ser feito no contexto de comportamentos, interações, regras de negócio, personas e requisitos funcionais e não funcionais de um produto.<BR>
 Exemplos:<BR>
+<li>
 - Declaração de Visão do Produto (Escopo do Produto)<BR>
 - Produto Backlog <BR>
 - Planejamento de Release de Produto <BR>
@@ -20,6 +21,7 @@ Exemplos:<BR>
 - Especificação de software (Memorial Descritivo) <BR>
 - Mapa de Personas (Proto persona) <BR>
 - Mapa da Jornada dos usuários <BR>
+</li>
 <BR>
 <b>Artefato Intermediário:</b><BR>
 São documento(s), modelo(s) ou objeto(s) que demonstra desenvolvimento dos incrementos do produto (entregas).<BR>
