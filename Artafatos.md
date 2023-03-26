@@ -1,9 +1,27 @@
-<html><body>
-<!--StartFragment--><p data-renderer-start-pos="265"><strong data-renderer-mark="true">Conceitos:</strong></p><div class="css-79elbk"></div><div class="pm-table-container with-shadow-observer" data-layout="default" style="width: inherit;"><div class="pm-table-wrapper"><div class="sentinel-left"></div>
+Conceitos
+<BR>
+<b>Artefato de Entrada</b>
+Documento(s), modelo(s) ou objeto(s) que descreve o que deve ser feito no contexto de comportamentos, interações, regras de negócio, personas e requisitos funcionais e não funcionais de um produto.<BR>
+Exemplos:<BR>
+- Declaração de Visão do Produto (Escopo do Produto)<BR>
+- Produto Backlog <BR>
+- Planejamento de Release de Produto <BR>
+- Histórias do usuário <BR>
+- BDD (Desenvolvimento Orientado a Comportamento) <BR>
+- Glossário de Termos de Negócio <BR>
+- Diagrama de Casos de Uso (Modelo da UML) <BR>
+- Especificação de Requisitos Funcionais e Não Funcionais <BR>
+- Protótipo de Baixa ou Alta fidelidade <BR>
+- Desenho de interfaces de usuário <BR> 
+- Especificação de software (Memorial Descritivo) <BR>
+- Mapa de Personas (Proto persona) <BR>
+- Mapa da Jornada dos usuários <BR>
+<BR>
+<BR>
 
 Item | Descrição
 -- | --
-Artefato de Entrada | Documento(s), modelo(s) ou objeto(s) que descreve o que deve ser feito no contexto de comportamentos, interações, regras de negócio, personas e requisitos funcionais e não funcionais de um produto.Exemplos:Declaração de Visão do Produto (Escopo do Produto)Produto Backlog Planejamento de Release de ProdutoHistórias do usuárioBDD (Desenvolvimento Orientado a Comportamento)Glossário de Termos de NegócioDiagrama de Casos de Uso (Modelo da UML)Especificação de Requisitos Funcionais e Não FuncionaisProtótipo de alta e/ou baixa fidelidadeDesenho de interface de usuário Especificação de requisitos (Memorial Descritivo)Mapa de Personas (Proto persona)Mapa da Jornada dos usuários
+Artefato de Entrada | .Exemplos:
 Artefato Intermediário | Documento(s), modelo(s) ou objeto(s) que demonstra desenvolvimento das entregas do produto
 - Sprint Backlog 
 - Incremento do Produto
