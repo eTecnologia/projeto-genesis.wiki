@@ -8,6 +8,8 @@ Exemplos:
 <li> Declaração de Visão do Produto (Escopo do Produto)</li>
 <li> Produto Backlog </li>
 <li> Planejamento de Release de Produto </li>
+<li> Meta do Produto </li>
+<li> Business Story (História de Negócio)</li>
 <li> Regras de Negócio </li>
 <li> Hipóteses (geralmente elas representam regras de negócio e/ou até funcionalidades que precisam ser validadas, antes de incorporadas no desenvolvimento do produto).</li>
 <li> Histórias do usuário</li>
