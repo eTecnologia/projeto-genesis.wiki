@@ -23,7 +23,7 @@ Exemplos:
 </ul>
 <BR>
 <b>Artefato Intermediário:</b><BR>
-São documento(s), modelo(s) ou objeto(s) que demonstra desenvolvimento dos incrementos do produto (entregas).<BR>
+São documento(s), modelo(s) ou objeto(s) que demonstram desenvolvimento dos incrementos do produto (entregas).<BR>
 Exemplos:<BR>
 <ul>
 <li> Sprint Backlog </li>
