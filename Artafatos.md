@@ -22,7 +22,7 @@ Exemplos:<BR>
 - Mapa da Jornada dos usuários <BR>
 <BR>
 <b>Artefato Intermediário:</b><BR>
-São documento(s), modelo(s) ou objeto(s) que demonstra desenvolvimento do incrementos do produto (entregas).<BR>
+São documento(s), modelo(s) ou objeto(s) que demonstra desenvolvimento dos incrementos do produto (entregas).<BR>
 Exemplos:<BR>
 - Sprint Backlog<BR>
 - Incremento do Produto<BR>
