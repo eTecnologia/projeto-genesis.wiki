@@ -1,6 +1,6 @@
 Spike é uma abordagem de desenvolvimento de produto de software originado no XP ([Programação Extrema](https://pt.wikipedia.org/wiki/Programa%C3%A7%C3%A3o_extrema)) que usa o programa mais simples possível para explorar soluções potenciais. É usado para determinar quanto trabalho será necessário para resolver ou contornar um problema de [software](https://pt.wikipedia.org/wiki/Software). Normalmente, um "teste spike" envolve a coleta de informações adicionais ou testes para casos extremos facilmente reproduzíveis. 
 
-<D>Aplicação:<D>  
+**Aplicação:**  
 Skipe pode ser empregado para validar hipóteses, gerar conhecimento, aprendizado, mitigar riscos entre aplicações, segue uma lista de possíveis aplicação do Spike:
 - Spike pode ser utilizado para validar hipóteses de negócio
 - Para familiarizar e/ou aprimorar conhecimento da equipe sobre novo hardware, software, componentes, tecnologia, algoritmo, framework etc
