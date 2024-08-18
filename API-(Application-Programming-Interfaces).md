@@ -31,14 +31,12 @@ APIs devem ser seguras, especialmente quando envolvem dados sensíveis, lista de
 ### Por que as APIs são Importantes?
 - **Escalabilidade**: APIs permitem que diferentes partes de um sistema sejam desenvolvidas e escaladas independentemente.
 - **Reutilização de Código**: APIs permitem reutilizar funcionalidades em diferentes projetos, economizando tempo e esforço.
--**Portabilidade**: APIs habilitam a portabilidade de dados (troca de dados) entre aplicativos diferentes.
+- **Portabilidade**: APIs habilitam a portabilidade de dados (troca de dados) entre aplicativos diferentes.
+- **Interoperabilidade**: APIs permitem operações entre aplicativos diferentes
 
--**Interoperabilidade**: APIs permitem operações entre aplicativos diferentes
-
-
-##Conclusão:
+### Conclusão:
 Apresentamos um pequeno texto que expõem as principais características e exemplos práticos de uso das APIs, caso você tenha interesse em aprender mais sobre API fale conosco podemos ajuda-lo.
 
-Notas:<BR> 
+<B>Notas:</B><BR> 
 [1] JSON (JavaScript Object Notation), é um formato compacto, de padrão aberto e independente, de troca de dados simples e rápida entre softwares, especificado por Douglas Crockford em 2000, que utiliza texto legível a humanos, no formato atributo-valor. [Veja+](https://pt.wikipedia.org/wiki/JSON)<BR>
 [2] XML (Extensible Markup Language) é um tipo de linguagem de marcação da [W3C](https://pt.wikipedia.org/wiki/W3C), derivada da linguagem SGML, utilizada para compartilhamento fácil de informações por intermédio da internet, através da criação de documentos com dados organizados hierarquicamente para ser usado por diferentes sistemas informatizados. [Veja+](https://pt.wikipedia.org/wiki/XML)
